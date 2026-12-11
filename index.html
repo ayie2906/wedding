@@ -221,19 +221,40 @@ section{position:relative}
 .enh-list .v{font-size:14px;letter-spacing:.06em;white-space:nowrap;color:var(--green)}
 .enh-list .v b{font-weight:400}
 
-/* CTA */
-.cta{background:var(--green);color:#fff;text-align:center;padding:clamp(110px,14vw,170px) 0;overflow:hidden}
-.cta .mark{position:absolute;left:50%;top:50%;width:min(640px,110vw);aspect-ratio:1;margin:calc(min(640px,110vw)/-2) 0 0 calc(min(640px,110vw)/-2);pointer-events:none;transition:transform 1.2s var(--ease)}
-.cta .mark img{width:100%;height:100%;opacity:.07;animation:breathe 9s ease-in-out infinite}
-@keyframes breathe{0%,100%{transform:scale(1);opacity:.045}50%{transform:scale(1.04);opacity:.075}}
-.cta .eyebrow{color:var(--onGreen);opacity:.8}
-.cta h2{font-size:clamp(40px,5.6vw,72px);margin:18px auto 22px;max-width:14ch}
-.cta h2 em{font-style:italic}
-.cta p{color:rgba(255,255,255,.78);max-width:520px;margin:0 auto}
-.cta .contact{display:flex;justify-content:center;gap:34px;flex-wrap:wrap;margin:34px 0 40px;font-size:14px;letter-spacing:.06em}
-.cta .contact a{border-bottom:1px solid rgba(255,255,255,.3);padding-bottom:3px;transition:border-color .3s}
-.cta .contact a:hover{border-color:#fff}
-.cta .wrap{position:relative;z-index:2}
+/* CTA: invitation card */
+.cta{background:var(--cream);padding:clamp(90px,12vw,150px) 0;position:relative;overflow:hidden}
+.cta::before{content:"";position:absolute;inset:0;background:radial-gradient(60% 50% at 50% 45%,rgba(255,255,255,.7),transparent 70%);pointer-events:none}
+.invite{position:relative;max-width:640px;margin:0 auto;background:#FBFBF7;padding:clamp(56px,7vw,84px) clamp(28px,6vw,72px);text-align:center;box-shadow:0 40px 80px -50px rgba(71,86,56,.45);opacity:0;transform:translateY(40px);transition:opacity 1.2s var(--ease),transform 1.2s var(--ease)}
+.invite.in{opacity:1;transform:none}
+.frame{position:absolute;pointer-events:none;border:1px solid var(--green);clip-path:inset(50% 50% 50% 50%);transition:clip-path 1.8s var(--ease) .3s}
+.frame.f1{inset:0;opacity:.5}
+.frame.f2{inset:10px;opacity:.28;transition-delay:.55s}
+.invite.in .frame{clip-path:inset(0 0 0 0)}
+.corner{position:absolute;width:26px;height:26px;border:0 solid var(--brown);opacity:0;transition:opacity 1s 2.2s}
+.invite.in .corner{opacity:.7}
+.corner.tl{top:18px;left:18px;border-top-width:1px;border-left-width:1px}
+.corner.tr{top:18px;right:18px;border-top-width:1px;border-right-width:1px}
+.corner.bl{bottom:18px;left:18px;border-bottom-width:1px;border-left-width:1px}
+.corner.br{bottom:18px;right:18px;border-bottom-width:1px;border-right-width:1px}
+.invite>*:not(.frame):not(.corner){opacity:0;transform:translateY(14px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.invite.in>*:not(.frame):not(.corner){opacity:1;transform:none}
+.invite.in>:nth-child(7){transition-delay:0.45s}.invite.in>:nth-child(8){transition-delay:0.60s}.invite.in>:nth-child(9){transition-delay:0.75s}.invite.in>:nth-child(10){transition-delay:0.90s}.invite.in>:nth-child(11){transition-delay:1.05s}.invite.in>:nth-child(12){transition-delay:1.20s}.invite.in>:nth-child(13){transition-delay:1.35s}.invite.in>:nth-child(14){transition-delay:1.50s}
+.inv-emblem{width:64px;height:64px;margin:0 auto 22px;animation:breathe 7s ease-in-out infinite}
+@keyframes breathe{0%,100%{scale:1}50%{scale:1.06}}
+.inv-rule{display:flex;align-items:center;gap:16px;justify-content:center;font-size:10.5px;letter-spacing:.32em;text-transform:uppercase;color:var(--green)}
+.inv-rule::before,.inv-rule::after{content:"";height:1px;width:46px;background:var(--brown);opacity:.5}
+.inv-kicker{font-family:var(--serif);font-style:italic;font-size:21px;color:var(--muted);margin:26px 0 6px}
+.invite h2{font-size:clamp(38px,5vw,60px);color:var(--green);margin-bottom:22px}
+.invite h2 em{font-style:italic}
+.inv-text{color:var(--muted);max-width:420px;margin:0 auto}
+.invite .contact{display:flex;justify-content:center;align-items:center;gap:18px;flex-wrap:wrap;margin:30px 0 34px;font-size:14px;letter-spacing:.05em;color:var(--ink)}
+.invite .contact a{border-bottom:1px solid var(--line);padding-bottom:3px;transition:border-color .3s,color .3s}
+.invite .contact a:hover{border-color:var(--green);color:var(--green)}
+.invite .dot{color:var(--brown);font-size:10px}
+.inv-btn{color:#fff;background:var(--green);border-color:var(--green)}
+.inv-btn::before{background:var(--brown)}
+.inv-btn:hover{border-color:var(--brown)}
+.inv-foot{margin-top:34px;font-size:10.5px;letter-spacing:.3em;text-transform:uppercase;color:var(--muted)}
 
 
 /* Reveal */
@@ -277,6 +298,8 @@ section{position:relative}
   .rv,.mask{opacity:1;transform:none;clip-path:none}
   .hero h1 .ln span,.hero p.lead,.hero .ctas,.hero .eyebrow{transform:none;opacity:1}
   canvas#petals{display:none}
+  .invite,.invite>*{opacity:1!important;transform:none!important}
+  .frame{clip-path:none}.corner{opacity:.7}
 }
 </style>
 </head>
@@ -285,7 +308,7 @@ section{position:relative}
 <!-- HERO -->
 <section class="hero">
   <div class="hero-media" id="heroMedia">
-    <img src="images/wedding-ceremony-garden.jpg" alt="Garden wedding ceremony set-up with a floral arch and aisle at GDAS Bali" fetchpriority="high">
+    <img src="images/wedding-ceremony-garden.webp" srcset="images/wedding-ceremony-garden-m.webp 900w, images/wedding-ceremony-garden.webp 1600w" sizes="100vw" alt="Garden wedding ceremony set-up with a floral arch and aisle at GDAS Bali" fetchpriority="high">
   </div>
   <canvas id="petals"></canvas>
   <div class="wrap hero-inner">
@@ -323,8 +346,8 @@ section{position:relative}
       </div>
     </div>
     <div class="intro-photos">
-      <div class="ph p1 mask"><img data-px src="images/wedding-arch-chairs.jpg" alt="Wedding arch with white orchids beside the rice fields"></div>
-      <div class="ph p2 mask d1"><img data-px src="images/wedding-white-florals.jpg" alt="White hydrangea and rose florals on the dinner table"></div>
+      <div class="ph p1 mask"><img data-px src="images/wedding-arch-chairs.webp" alt="Wedding arch with white orchids beside the rice fields"></div>
+      <div class="ph p2 mask d1"><img data-px src="images/wedding-white-florals.webp" alt="White hydrangea and rose florals on the dinner table"></div>
       <div class="badge" aria-hidden="true">
         <svg viewBox="0 0 120 120"><defs><path id="circ" d="M60,60 m-46,0 a46,46 0 1,1 92,0 a46,46 0 1,1 -92,0"/></defs><text><textPath href="#circ">Intimate Weddings · Ubud Bali · </textPath></text></svg>
       </div>
@@ -451,19 +474,19 @@ section{position:relative}
       <h2 class="rv d1">Your Day, <em>Unfolding</em></h2>
     </div>
     <div class="moment">
-      <figure class="mask"><img data-px src="images/wedding-arrival-procession.jpg" alt="Bride and groom arriving through the tropical gardens with Balinese dancers" loading="lazy"></figure>
+      <figure class="mask"><img data-px src="images/wedding-arrival-procession.webp" alt="Bride and groom arriving through the tropical gardens with Balinese dancers" loading="lazy"></figure>
       <div class="m-copy"><span class="m-num rv">01</span><h3 class="rv d1">The Arrival</h3><p class="rv d2">Step into your celebration through the tropical gardens, with the people who matter most beside you.</p></div>
     </div>
     <div class="moment flip">
-      <figure class="mask"><img data-px src="images/wedding-ring-exchange.jpg" alt="Ring exchange beneath a flower-dressed arch by the rice fields" loading="lazy"></figure>
+      <figure class="mask"><img data-px src="images/wedding-ring-exchange.webp" alt="Ring exchange beneath a flower-dressed arch by the rice fields" loading="lazy"></figure>
       <div class="m-copy"><span class="m-num rv">02</span><h3 class="rv d1">The Vows</h3><p class="rv d2">Promise forever beneath a flower-dressed arch, with the rice fields of Ubud as your witness.</p></div>
     </div>
     <div class="moment">
-      <figure class="mask"><img data-px src="images/wedding-petal-toss.jpg" alt="Newlyweds laughing as petals are thrown over them" loading="lazy"></figure>
+      <figure class="mask"><img data-px src="images/wedding-petal-toss.webp" alt="Newlyweds laughing as petals are thrown over them" loading="lazy"></figure>
       <div class="m-copy"><span class="m-num rv">03</span><h3 class="rv d1">The Celebration</h3><p class="rv d2">Petals in the air and laughter all around — the very first moments of married life.</p></div>
     </div>
     <div class="moment flip">
-      <figure class="mask"><img data-px src="images/wedding-couple-palm.jpg" alt="Groom embracing the bride beneath a palm tree" loading="lazy"></figure>
+      <figure class="mask"><img data-px src="images/wedding-couple-palm.webp" alt="Groom embracing the bride beneath a palm tree" loading="lazy"></figure>
       <div class="m-copy"><span class="m-num rv">04</span><h3 class="rv d1">Just the Two of You</h3><p class="rv d2">Slip away to the gardens for quiet moments together before your evening begins.</p></div>
     </div>
   </div>
@@ -471,7 +494,7 @@ section{position:relative}
 
 <!-- FULL-BLEED -->
 <section class="bleed">
-  <img data-px src="images/wedding-vows-umbrellas.jpg" alt="Couple exchanging vows between Balinese ceremonial umbrellas by the rice fields" loading="lazy">
+  <img data-px src="images/wedding-vows-umbrellas.webp" srcset="images/wedding-vows-umbrellas-m.webp 900w, images/wedding-vows-umbrellas.webp 1600w" sizes="100vw" alt="Couple exchanging vows between Balinese ceremonial umbrellas by the rice fields" loading="lazy">
   <div class="bleed-copy wrap">
     <p class="rv">Every detail gently held.<br><em>Every moment entirely yours.</em></p>
   </div>
@@ -485,16 +508,16 @@ section{position:relative}
       <h2 class="rv d1">A Glimpse of <em>Your Day</em></h2>
     </div>
     <div class="masonry">
-      <figure class="rv"><button type="button" aria-label="View larger: Garden ceremony set-up with floral arch and aisle"><img src="images/wedding-ceremony-garden.jpg" alt="Garden ceremony set-up with floral arch and aisle" loading="lazy"></button></figure>
-      <figure class="rv d1"><button type="button" aria-label="View larger: Bride and groom arriving with Balinese dancers and white umbrellas"><img src="images/wedding-procession-portrait.jpg" alt="Bride and groom arriving with Balinese dancers and white umbrellas" loading="lazy"></button></figure>
-      <figure class="rv d2"><button type="button" aria-label="View larger: Petal aisle lined with white flowers under a blue sky"><img src="images/wedding-aisle-blue-sky.jpg" alt="Petal aisle lined with white flowers under a blue sky" loading="lazy"></button></figure>
-      <figure class="rv"><button type="button" aria-label="View larger: Bride placing the ring on the groom’s finger beneath the arch"><img src="images/wedding-ring-exchange.jpg" alt="Bride placing the ring on the groom’s finger beneath the arch" loading="lazy"></button></figure>
-      <figure class="rv d1"><button type="button" aria-label="View larger: Bride and groom running hand in hand across the garden lawn"><img src="images/wedding-couple-lawn.jpg" alt="Bride and groom running hand in hand across the garden lawn" loading="lazy"></button></figure>
-      <figure class="rv d2"><button type="button" aria-label="View larger: Wedding arch with green drapery and white orchids"><img src="images/wedding-arch-detail.jpg" alt="Wedding arch with green drapery and white orchids" loading="lazy"></button></figure>
-      <figure class="rv"><button type="button" aria-label="View larger: Wedding procession along the garden boardwalk"><img src="images/wedding-procession-boardwalk.jpg" alt="Wedding procession along the garden boardwalk" loading="lazy"></button></figure>
-      <figure class="rv d1"><button type="button" aria-label="View larger: Cascading floral garland on a sage velvet dinner table"><img src="images/wedding-table-garland.jpg" alt="Cascading floral garland on a sage velvet dinner table" loading="lazy"></button></figure>
-      <figure class="rv d2"><button type="button" aria-label="View larger: Bride and groom laughing on a stone path through the gardens"><img src="images/wedding-couple-path.jpg" alt="Bride and groom laughing on a stone path through the gardens" loading="lazy"></button></figure>
-      <figure class="rv"><button type="button" aria-label="View larger: Aisle florals of hydrangea, pine and white tulips"><img src="images/wedding-aisle.jpg" alt="Aisle florals of hydrangea, pine and white tulips" loading="lazy"></button></figure>
+      <figure class="rv"><button type="button" aria-label="View larger: Garden ceremony set-up with floral arch and aisle"><img src="images/wedding-ceremony-garden.webp" srcset="images/wedding-ceremony-garden-m.webp 900w, images/wedding-ceremony-garden.webp 1600w" sizes="100vw" alt="Garden ceremony set-up with floral arch and aisle" loading="lazy"></button></figure>
+      <figure class="rv d1"><button type="button" aria-label="View larger: Bride and groom arriving with Balinese dancers and white umbrellas"><img src="images/wedding-procession-portrait.webp" alt="Bride and groom arriving with Balinese dancers and white umbrellas" loading="lazy"></button></figure>
+      <figure class="rv d2"><button type="button" aria-label="View larger: Petal aisle lined with white flowers under a blue sky"><img src="images/wedding-aisle-blue-sky.webp" alt="Petal aisle lined with white flowers under a blue sky" loading="lazy"></button></figure>
+      <figure class="rv"><button type="button" aria-label="View larger: Bride placing the ring on the groom’s finger beneath the arch"><img src="images/wedding-ring-exchange.webp" alt="Bride placing the ring on the groom’s finger beneath the arch" loading="lazy"></button></figure>
+      <figure class="rv d1"><button type="button" aria-label="View larger: Bride and groom running hand in hand across the garden lawn"><img src="images/wedding-couple-lawn.webp" alt="Bride and groom running hand in hand across the garden lawn" loading="lazy"></button></figure>
+      <figure class="rv d2"><button type="button" aria-label="View larger: Wedding arch with green drapery and white orchids"><img src="images/wedding-arch-detail.webp" alt="Wedding arch with green drapery and white orchids" loading="lazy"></button></figure>
+      <figure class="rv"><button type="button" aria-label="View larger: Wedding procession along the garden boardwalk"><img src="images/wedding-procession-boardwalk.webp" alt="Wedding procession along the garden boardwalk" loading="lazy"></button></figure>
+      <figure class="rv d1"><button type="button" aria-label="View larger: Cascading floral garland on a sage velvet dinner table"><img src="images/wedding-table-garland.webp" alt="Cascading floral garland on a sage velvet dinner table" loading="lazy"></button></figure>
+      <figure class="rv d2"><button type="button" aria-label="View larger: Bride and groom laughing on a stone path through the gardens"><img src="images/wedding-couple-path.webp" alt="Bride and groom laughing on a stone path through the gardens" loading="lazy"></button></figure>
+      <figure class="rv"><button type="button" aria-label="View larger: Aisle florals of hydrangea, pine and white tulips"><img src="images/wedding-aisle.webp" alt="Aisle florals of hydrangea, pine and white tulips" loading="lazy"></button></figure>
     </div>
   </div>
 </section>
@@ -509,7 +532,7 @@ section{position:relative}
 
 <!-- SPLIT -->
 <section class="split">
-  <div class="ph"><img data-px src="images/wedding-table-setting.jpg" alt="Dinner table setting with rattan chargers, crystal glasses and greenery" loading="lazy"></div>
+  <div class="ph"><img data-px src="images/wedding-table-setting.webp" alt="Dinner table setting with rattan chargers, crystal glasses and greenery" loading="lazy"></div>
   <div class="split-copy">
     <div class="eyebrow rv">So You Can Simply Be Present</div>
     <h2 class="rv d1">We Hold the Details. <em>You Hold Each Other.</em></h2>
@@ -546,19 +569,26 @@ section{position:relative}
   </div>
 </section>
 
-<!-- CTA -->
+<!-- CTA: invitation card -->
 <section class="cta" id="book">
-  <div class="mark" id="ctaMark" aria-hidden="true"><img src="images/gdas-emblem-cream.png" alt="" loading="lazy"></div>
   <div class="wrap">
-    <div class="eyebrow rv">Begin Your Story</div>
-    <h2 class="rv d1">Let’s Plan Your Day <em>Together</em></h2>
-    <p class="rv d2">Share your date and your vision, and our wedding team will personally guide you through every step.</p>
-    <div class="contact rv d3">
-      <a href="mailto:hello@gdasbali.com?subject=Wedding%20Enquiry">hello@gdasbali.com</a>
-      <!-- TODO: replace 62XXXXXXXXXX with the wedding team's WhatsApp number (country code, no + or spaces) -->
+    <div class="invite" id="invite">
+      <span class="frame f1" aria-hidden="true"></span><span class="frame f2" aria-hidden="true"></span>
+      <span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
+      <img class="inv-emblem" src="images/gdas-emblem-green.png" alt="" width="64" height="64">
+      <div class="inv-rule"><span>Begin Your Story</span></div>
+      <p class="inv-kicker">You are warmly invited to</p>
+      <h2>Plan Your Day<br><em>With Us</em></h2>
+      <p class="inv-text">Share your date and your vision, and our wedding team will personally guide you through every step.</p>
+      <div class="contact">
+        <a href="mailto:hello@gdasbali.com?subject=Wedding%20Enquiry">hello@gdasbali.com</a>
+        <span class="dot" aria-hidden="true">✦</span>
+        <!-- TODO: replace 62XXXXXXXXXX with the wedding team's WhatsApp number (country code, no + or spaces) -->
       <a href="https://wa.me/62XXXXXXXXXX?text=Hello%2C%20I%27d%20like%20to%20enquire%20about%20a%20wedding%20at%20GDAS%20Bali" target="_blank" rel="noopener">WhatsApp us</a>
+      </div>
+      <a href="mailto:hello@gdasbali.com?subject=Wedding%20Enquiry" id="bookBtn" class="btn inv-btn"><span>Book Your Wedding</span> <span class="arr">→</span></a>
+      <p class="inv-foot">GDAS Bali · Ubud, Bali</p>
     </div>
-    <a href="mailto:hello@gdasbali.com?subject=Wedding%20Enquiry" id="bookBtn" class="btn btn-solid rv d3"><span>Book Your Wedding</span> <span class="arr">→</span></a>
   </div>
 </section>
 
@@ -592,7 +622,7 @@ section{position:relative}
       io.unobserve(e.target);
     });
   }, {threshold:.15, rootMargin:'0px 0px -40px 0px'});
-  document.querySelectorAll('.rv').forEach(function(el){ io.observe(el); });
+  document.querySelectorAll('.rv,.invite').forEach(function(el){ io.observe(el); });
   // Masked photos are clipped to nothing until revealed, so watch their visible container instead
   var ioMask = new IntersectionObserver(function(es){
     es.forEach(function(e){ if (!e.isIntersecting) return; e.target.querySelectorAll('.mask').forEach(function(m){ m.classList.add('in'); }); ioMask.unobserve(e.target); });
@@ -606,21 +636,13 @@ section{position:relative}
     requestAnimationFrame(step);
   }
 
-  // Emblem in the closing section follows the mouse gently
-  var cta = document.getElementById('book'), mark = document.getElementById('ctaMark');
-  if (!reduce && cta && mark) cta.addEventListener('mousemove', function(e){
-    var r = cta.getBoundingClientRect();
-    var x = ((e.clientX - r.left) / r.width - .5) * 30, y = ((e.clientY - r.top) / r.height - .5) * 30;
-    mark.style.transform = 'translate3d(' + x.toFixed(1) + 'px,' + y.toFixed(1) + 'px,0)';
-  });
-
   // Package buttons prefill the enquiry email
   document.querySelectorAll('[data-pkg]').forEach(function(a){
     a.addEventListener('click', function(){
       var s = encodeURIComponent('Wedding Enquiry – ' + a.dataset.pkg);
       var b = document.getElementById('bookBtn');
       b.href = 'mailto:hello@gdasbali.com?subject=' + s;
-      document.querySelector('.cta .contact a').href = b.href;
+      document.querySelector('.invite .contact a').href = b.href;
     });
   });
 

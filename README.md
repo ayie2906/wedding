@@ -25,6 +25,7 @@ The page then goes live at `https://ayie2906.github.io/wedding/`.
 - Package cards lift on hover; enhancement rows slide open
 - "Your Day, Unfolding" story photos wipe in as you scroll; the full-width vows photo drifts with parallax
 - Gallery photos open full screen (arrows, swipe on phones, Esc to close)
-- GDAS emblem breathes softly behind the closing section and follows the mouse; it also sits at the centre of the turning badge by the intro photos
+- Closing invitation card rises in, its double frame opens from the centre, text appears line by line and the GDAS emblem breathes softly; the emblem also sits at the centre of the turning badge by the intro photos
+- Photos are WebP; phones get smaller copies of the hero and the full-width vows photo
 - No header or footer of its own: the page sits inside gdasbali.com's menu and footer
 - All motion is switched off for visitors who set "reduce motion" on their device
