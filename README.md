@@ -15,7 +15,6 @@ The page then goes live at `https://ayie2906.github.io/wedding/`.
 
 - Replace `62XXXXXXXXXX` in `index.html` with the wedding team's WhatsApp number.
 - Add booking, deposit and cancellation terms.
-- Replace the 6 placeholder photos (marked `data-placeholder`, from picsum.photos) in the package cards and the "Your Stay" section with real photos.
 
 
 ## Motion

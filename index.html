@@ -109,10 +109,6 @@ section{position:relative}
 .pk{background:var(--paper);border:1px solid var(--line);padding:46px 38px 40px;display:flex;flex-direction:column;position:relative;transition:transform .6s var(--ease),box-shadow .6s var(--ease)}
 .pk:hover{transform:translateY(-8px);box-shadow:0 30px 60px -30px rgba(47,56,38,.35)}
 .pk .tag{position:absolute;top:0;left:50%;transform:translate(-50%,-50%);background:var(--gold);color:#fff;font-size:10px;letter-spacing:.24em;text-transform:uppercase;padding:7px 14px;white-space:nowrap}
-.pk-img{margin:-46px -38px 30px;aspect-ratio:10/7;overflow:hidden;background:var(--line)}
-.pk-img img{width:100%;height:100%;object-fit:cover;transition:scale 1.2s var(--ease)}
-.pk:hover .pk-img img{scale:1.05}
-.pk.feature .tag{z-index:2}
 .pk .num{font-family:var(--serif);font-size:15px;color:var(--gold);letter-spacing:.1em}
 .pk h3{font-size:31px;margin:12px 0 6px}
 .pk .for{font-size:13px;color:var(--muted)}
@@ -175,17 +171,6 @@ section{position:relative}
 .steps li{display:grid;grid-template-columns:42px 1fr;align-items:baseline;font-size:15px;color:rgba(255,255,255,.85);counter-increment:s}
 .steps li::before{content:"0" counter(s);font-family:var(--serif);font-size:22px;color:var(--onGreen)}
 
-/* Your Stay */
-.stay-sec{padding:clamp(100px,12vw,150px) 0 0}
-.stay-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-.stay-card figure{aspect-ratio:9/11;overflow:hidden;background:var(--line)}
-.stay-card img{width:100%;height:100%;object-fit:cover;transition:scale 1.4s var(--ease)}
-.stay-card:hover img{scale:1.05}
-.stay-cap{padding:26px 4px 0}
-.stay-cap h3{font-size:30px;margin:10px 0 10px}
-.stay-cap p{color:var(--muted);font-size:15px;max-width:340px}
-.stay-card:nth-child(2){margin-top:50px}
-
 /* Enhancements */
 .enh{padding:clamp(100px,12vw,150px) 0}
 .enh-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(40px,7vw,100px)}
@@ -230,9 +215,7 @@ section{position:relative}
 @media (max-width:900px){
   .intro-grid,.inc-top,.split,.enh-grid{grid-template-columns:1fr}
   .inc-top p{justify-self:start}
-  .pk-grid,.inc-grid,.stay-grid{grid-template-columns:1fr}
-  .stay-card:nth-child(2){margin-top:0}
-  .stay-card figure{aspect-ratio:4/3}
+  .pk-grid,.inc-grid{grid-template-columns:1fr}
   .inc,.inc+.inc{padding:36px 0 26px;border-left:0;border-bottom:1px solid var(--line)}
   .enh-side{position:static}
   .band-grid{grid-template-columns:1fr 1fr;row-gap:30px}
@@ -248,7 +231,6 @@ section{position:relative}
 @media (max-width:560px){
   .facts{gap:26px}.facts div{font-size:36px}
   .pk{padding:40px 26px 32px}
-  .pk-img{margin:-40px -26px 26px}
   .enh-list .n{font-size:19px}
 }
 @media (prefers-reduced-motion:reduce){
@@ -320,8 +302,6 @@ section{position:relative}
     </div>
     <div class="pk-grid">
       <article class="pk rv">
-        <!-- PLACEHOLDER photo: replace src -->
-        <figure class="pk-img"><img src="https://picsum.photos/seed/gdas-couple/800/560" alt="Intimate Couple package" loading="lazy" data-placeholder></figure>
         <div class="num">I.</div>
         <h3>Intimate Couple</h3>
         <div class="for">For the bride and groom</div>
@@ -337,8 +317,6 @@ section{position:relative}
         <a href="#book" data-pkg="Intimate Couple" class="btn"><span>Enquire</span> <span class="arr">→</span></a>
       </article>
       <article class="pk feature rv d1">
-        <!-- PLACEHOLDER photo: replace src -->
-        <figure class="pk-img"><img src="https://picsum.photos/seed/gdas-ten/800/560" alt="Intimate Wedding for 10 package" loading="lazy" data-placeholder></figure>
         <div class="tag">Signature</div>
         <div class="num">II.</div>
         <h3>Intimate Wedding for 10</h3>
@@ -356,8 +334,6 @@ section{position:relative}
         <a href="#book" data-pkg="Intimate Wedding for 10" class="btn"><span>Enquire</span> <span class="arr">→</span></a>
       </article>
       <article class="pk rv d2">
-        <!-- PLACEHOLDER photo: replace src -->
-        <figure class="pk-img"><img src="https://picsum.photos/seed/gdas-twenty/800/560" alt="Intimate Wedding for 20 package" loading="lazy" data-placeholder></figure>
         <div class="num">III.</div>
         <h3>Intimate Wedding for 20</h3>
         <div class="for">Up to 20 guests including the couple</div>
@@ -456,30 +432,6 @@ section{position:relative}
       <li>We curate vendors and build your timeline</li>
       <li>Arrive, breathe, and say “I do”</li>
     </ol>
-  </div>
-</section>
-
-<!-- YOUR STAY (placeholder photos: replace src) -->
-<section class="stay-sec">
-  <div class="wrap">
-    <div class="pk-head">
-      <div class="eyebrow rv">Before &amp; After the Vows</div>
-      <h2 class="rv d1">Your Stay</h2>
-    </div>
-    <div class="stay-grid">
-      <article class="stay-card rv">
-        <figure><img src="https://picsum.photos/seed/gdas-villa/900/1100" alt="Prestige Pool Villa" loading="lazy" data-placeholder></figure>
-        <div class="stay-cap"><span class="eyebrow">For the couple</span><h3>Prestige Pool Villa</h3><p>Two nights with breakfast, your private retreat before and after the ceremony.</p></div>
-      </article>
-      <article class="stay-card rv d1">
-        <figure><img src="https://picsum.photos/seed/gdas-deluxe/900/1100" alt="Grand Deluxe Room" loading="lazy" data-placeholder></figure>
-        <div class="stay-cap"><span class="eyebrow">For your guests</span><h3>Grand Deluxe Rooms</h3><p>Two nights with breakfast for your guests in the 10 and 20 guest packages.</p></div>
-      </article>
-      <article class="stay-card rv d2">
-        <figure><img src="https://picsum.photos/seed/gdas-spa/900/1100" alt="Arana Spa" loading="lazy" data-placeholder></figure>
-        <div class="stay-cap"><span class="eyebrow">For the two of you</span><h3>Arana Spa</h3><p>A 60-minute massage for the bride and groom, included in every package.</p></div>
-      </article>
-    </div>
   </div>
 </section>
 
