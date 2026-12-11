@@ -15,7 +15,7 @@ The page then goes live at `https://ayie2906.github.io/wedding/`.
 
 - Replace `62XXXXXXXXXX` in `index.html` with the wedding team's WhatsApp number.
 - Add booking, deposit and cancellation terms.
-- Add the real social media links in the footer.
+
 
 ## Motion
 
@@ -23,5 +23,5 @@ The page then goes live at `https://ayie2906.github.io/wedding/`.
 - Still highlights band under the hero (four items fade in)
 - Sections fade up on scroll, photos wipe in and drift with a light parallax, numbers count up, icons draw themselves
 - Package cards lift on hover; enhancement rows slide open
-- Header turns to frosted glass once the page is scrolled
+- No header or footer of its own: the page sits inside gdasbali.com's menu and footer
 - All motion is switched off for visitors who set "reduce motion" on their device

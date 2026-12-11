@@ -38,39 +38,17 @@ h2{font-size:clamp(34px,4.4vw,54px)}
 .btn .arr{transition:transform .4s var(--ease)}
 .btn:hover .arr{transform:translateX(4px)}
 
-/* Header */
-header{position:fixed;inset:0 0 auto;z-index:50;transition:background .5s,backdrop-filter .5s,padding .5s,box-shadow .5s;padding:22px 0}
-header.solid{background:rgba(237,239,229,.82);backdrop-filter:blur(14px) saturate(1.2);-webkit-backdrop-filter:blur(14px) saturate(1.2);padding:12px 0;box-shadow:0 1px 0 var(--line)}
-.nav{display:flex;align-items:center;justify-content:space-between;gap:24px}
-.brand{font-family:var(--serif);font-size:24px;letter-spacing:.14em;color:#fff;transition:color .5s;white-space:nowrap}
-.brand small{display:block;font:400 9px/1 var(--sans);letter-spacing:.32em;opacity:.75;margin-top:3px}
-header.solid .brand,header.solid .menu a{color:var(--ink)}
-.menu{display:flex;gap:26px;list-style:none}
-.menu a{color:#fff;font-size:12.5px;letter-spacing:.08em;position:relative;transition:color .5s}
-.menu a::after{content:"";position:absolute;left:0;bottom:-5px;height:1px;width:100%;background:currentColor;transform:scaleX(0);transform-origin:right;transition:transform .45s var(--ease)}
-.menu a:hover::after,.menu a.on::after{transform:scaleX(1);transform-origin:left}
-.nav .btn{padding:11px 20px;font-size:11px}
-header:not(.solid) .nav .btn{color:#fff}
-header:not(.solid) .nav .btn::before{background:#fff}
-header:not(.solid) .nav .btn:hover{color:var(--green)}
-header.solid .nav .btn{color:var(--green)}
-header.solid .nav .btn:hover{color:#fff}
-header.solid .nav .btn::before{background:var(--green)}
-.burger{display:none;background:none;border:0;width:30px;height:20px;position:relative;cursor:pointer}
-.burger i{position:absolute;left:0;right:0;height:1px;background:#fff;transition:.4s}
-.burger i:nth-child(1){top:2px}.burger i:nth-child(2){top:10px}.burger i:nth-child(3){top:18px}
-header.solid .burger i{background:var(--ink)}
 
 /* Hero */
-.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;color:#fff;overflow:hidden;background:var(--deep)}
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;padding-top:clamp(130px,17vh,180px);color:#fff;overflow:hidden;background:var(--deep)}
 .hero-media{position:absolute;inset:-6% 0 0;will-change:transform}
 .hero-media .ph{position:absolute;inset:0}
 .hero-media img{width:100%;height:100%;object-fit:cover;animation:kenburns 22s var(--ease) infinite alternate}
 @keyframes kenburns{from{transform:scale(1.04)}to{transform:scale(1.14) translate(-1.5%,-1%)}}
 .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.72) 0%,rgba(0,0,0,.5) 45%,rgba(0,0,0,.15) 100%),linear-gradient(0deg,rgba(0,0,0,.45),transparent 50%),linear-gradient(180deg,rgba(0,0,0,.35),transparent 30%)}
-.hero-inner{position:relative;z-index:3;padding:0 0 clamp(70px,12vh,130px)}
+.hero-inner{position:relative;z-index:3;padding:0 0 clamp(60px,10vh,110px)}
 .hero .eyebrow{color:rgba(255,255,255,.82)}
-.hero h1{font-size:clamp(48px,7.4vw,104px);font-weight:300;margin:22px 0 26px;max-width:13ch}
+.hero h1{font-size:clamp(44px,min(6.2vw,10vh),96px);font-weight:300;margin:20px 0 24px;max-width:17ch}
 .hero h1 .ln{display:block;overflow:hidden;padding-bottom:.06em}
 .hero h1 .ln span{display:inline-block;transform:translateY(105%);animation:rise 1.3s var(--ease) forwards}
 .hero h1 .ln:nth-child(2) span{animation-delay:.18s}
@@ -223,20 +201,6 @@ section{position:relative}
 .cta .contact a:hover{border-color:#fff}
 .cta .wrap{position:relative;z-index:2}
 
-/* Footer */
-footer{background:var(--deep);border-top:1px solid rgba(237,239,229,.18);color:rgba(255,255,255,.72);padding:80px 0 34px;font-size:14px}
-.f-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:48px}
-footer h4{font:400 11px var(--sans);letter-spacing:.26em;text-transform:uppercase;color:#fff;margin-bottom:20px}
-footer ul{list-style:none;display:grid;gap:9px}
-footer a:hover{color:#fff}
-footer .brand{color:#fff;margin-bottom:18px;display:inline-block}
-.f-news{display:flex;border-bottom:1px solid rgba(255,255,255,.35);margin-top:6px}
-.f-news input{flex:1;background:none;border:0;color:#fff;font:300 14px var(--sans);padding:10px 0;outline:none}
-.f-news input::placeholder{color:rgba(255,255,255,.5)}
-.f-news button{background:none;border:0;color:#fff;font-size:18px;cursor:pointer;transition:transform .3s}
-.f-news button:hover{transform:translateX(4px)}
-.f-bottom{margin-top:64px;padding-top:26px;border-top:1px solid rgba(255,255,255,.12);display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font-size:12px;color:rgba(255,255,255,.5)}
-.social{display:flex;gap:16px;flex-wrap:wrap}
 
 /* Reveal */
 .rv{opacity:0;transform:translateY(34px);transition:opacity 1.1s var(--ease),transform 1.1s var(--ease)}
@@ -246,11 +210,6 @@ footer .brand{color:#fff;margin-bottom:18px;display:inline-block}
 .mask.in{clip-path:inset(0 0 0 0)}
 
 /* Responsive */
-@media (max-width:1080px){
-  .menu{display:none}.burger{display:block}.nav>.btn{display:none}
-  .menu.open{display:flex;position:fixed;inset:0;flex-direction:column;justify-content:center;align-items:center;gap:22px;background:var(--green);z-index:-1}
-  .menu.open a{color:#fff!important;font-family:var(--serif);font-size:28px;letter-spacing:0}
-}
 @media (max-width:900px){
   .intro-grid,.inc-top,.split,.enh-grid{grid-template-columns:1fr}
   .inc-top p{justify-self:start}
@@ -264,12 +223,10 @@ footer .brand{color:#fff;margin-bottom:18px;display:inline-block}
   .gal-grid{grid-template-columns:1fr 1fr;height:auto}
   .gal-grid figure{height:300px;margin:0}
   .g1{grid-column:1/-1}
-  .f-grid{grid-template-columns:1fr 1fr}
   .badge{left:auto;right:8px;bottom:-30px;width:96px;height:96px}
   .scroll-cue{display:none}
 }
 @media (max-width:560px){
-  .f-grid{grid-template-columns:1fr}
   .facts{gap:26px}.facts div{font-size:36px}
   .pk{padding:40px 26px 32px}
   .enh-list .n{font-size:19px}
@@ -283,23 +240,6 @@ footer .brand{color:#fff;margin-bottom:18px;display:inline-block}
 </style>
 </head>
 <body>
-
-<header id="hdr">
-  <div class="wrap nav">
-    <a href="https://gdasbali.com/" class="brand" aria-label="GDAS Bali home">GDAS BALI<small>HEALTH &amp; WELLNESS RESORT</small></a>
-    <ul class="menu" id="menu">
-      <li><a href="https://gdasbali.com/">Living</a></li>
-      <li><a href="https://gdasbali.com/">Wellbeing</a></li>
-      <li><a href="https://gdasbali.com/">Dining</a></li>
-      <li><a href="https://gdasbali.com/">Experiences</a></li>
-      <li><a href="https://gdasbali.com/" class="on">Retreats &amp; Events</a></li>
-      <li><a href="https://gdasbali.com/">Exclusive Offers</a></li>
-      <li><a href="https://gdasbali.com/sustainability">Sustainability</a></li>
-    </ul>
-    <a href="#book" class="btn"><span>Book Your Wedding</span></a>
-    <button class="burger" id="burger" aria-label="Open menu"><i></i><i></i><i></i></button>
-  </div>
-</header>
 
 <!-- HERO -->
 <section class="hero">
@@ -532,57 +472,14 @@ footer .brand{color:#fff;margin-bottom:18px;display:inline-block}
   </div>
 </section>
 
-<footer>
-  <div class="wrap">
-    <div class="f-grid">
-      <div>
-        <a href="https://gdasbali.com/" class="brand">GDAS BALI<small>HEALTH &amp; WELLNESS RESORT</small></a>
-        <p>Jl. Cempaka, Banjar Kumbuh, Mas,<br>Ubud, Gianyar Regency, Bali 80571</p>
-        <p style="margin-top:12px"><a href="https://maps.google.com/?q=GDAS+Bali+Ubud" target="_blank" rel="noopener">Get Direction →</a></p>
-      </div>
-      <div>
-        <h4>Explore</h4>
-        <ul>
-          <li><a href="https://gdasbali.com/">Living</a></li>
-          <li><a href="https://gdasbali.com/">Wellbeing</a></li>
-          <li><a href="https://gdasbali.com/">Dining</a></li>
-          <li><a href="https://gdasbali.com/">Experiences</a></li>
-        </ul>
-      </div>
-      <div>
-        <h4>&nbsp;</h4>
-        <ul>
-          <li><a href="https://gdasbali.com/">Retreats &amp; Events</a></li>
-          <li><a href="https://gdasbali.com/">Exclusive Offers</a></li>
-          <li><a href="https://gdasbali.com/sustainability">Sustainability</a></li>
-          <li><a href="mailto:hello@gdasbali.com">hello@gdasbali.com</a></li>
-        </ul>
-      </div>
-      <div>
-        <h4>Newsletter</h4>
-        <p>Stories and offers from Ubud, now and then.</p>
-        <form class="f-news" onsubmit="event.preventDefault();this.querySelector('input').value='';this.querySelector('input').placeholder='Thank you ✦';">
-          <input type="email" placeholder="Your email" aria-label="Email" required>
-          <button aria-label="Subscribe">→</button>
-        </form>
-      </div>
-    </div>
-    <div class="f-bottom">
-      <span>Copyright ©2026 GDAS Bali – Health and Wellness Resort</span>
-      <span class="social"><a href="#">Instagram</a><a href="#">Facebook</a><a href="#">YouTube</a><a href="#">LinkedIn</a><a href="#">Pinterest</a><a href="#">TikTok</a></span>
-    </div>
-  </div>
-</footer>
-
 <script>
 (function(){
   var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var hdr = document.getElementById('hdr'), media = document.getElementById('heroMedia');
+  var media = document.getElementById('heroMedia');
 
   // Frosted header + hero parallax + photo drift
   function onScroll(){
     var y = window.scrollY;
-    hdr.classList.toggle('solid', y > 40);
     if (reduce) return;
     if (y < window.innerHeight) media.style.transform = 'translate3d(0,' + (y * .3) + 'px,0)';
     var vh = window.innerHeight;
@@ -623,11 +520,6 @@ footer .brand{color:#fff;margin-bottom:18px;display:inline-block}
       document.querySelector('.cta .contact a').href = b.href;
     });
   });
-
-  // Mobile menu
-  var burger = document.getElementById('burger'), menu = document.getElementById('menu');
-  burger.addEventListener('click', function(){ menu.classList.toggle('open'); });
-  menu.addEventListener('click', function(){ menu.classList.remove('open'); });
 
   // Drifting petals in the hero
   if (reduce) return;
