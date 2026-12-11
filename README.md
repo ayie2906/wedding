@@ -15,6 +15,7 @@ The page then goes live at `https://ayie2906.github.io/wedding/`.
 
 - Replace `62XXXXXXXXXX` in `index.html` with the wedding team's WhatsApp number.
 - Add booking, deposit and cancellation terms.
+- Add the real social media links in the footer.
 
 
 ## Motion
@@ -27,5 +28,5 @@ The page then goes live at `https://ayie2906.github.io/wedding/`.
 - Gallery photos open full screen (arrows, swipe on phones, Esc to close)
 - Closing invitation card rises in, its double frame opens from the centre, text appears line by line and the GDAS emblem breathes softly; the emblem also sits at the centre of the turning badge by the intro photos
 - Photos are WebP; phones get smaller copies of the hero and the full-width vows photo
-- No header or footer of its own: the page sits inside gdasbali.com's menu and footer
+- No header of its own (it sits under the gdasbali.com menu). It has its own footer; remove the <footer class="site-footer"> block if gdasbali.com adds its own footer, so it does not appear twice.
 - All motion is switched off for visitors who set "reduce motion" on their device
