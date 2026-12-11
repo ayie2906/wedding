@@ -97,7 +97,8 @@ section{position:relative}
 .badge{position:absolute;left:-28px;bottom:6%;width:118px;height:118px;z-index:2}
 .badge svg{width:100%;height:100%;animation:spin 26s linear infinite}
 .badge text{font:400 9.6px var(--sans);letter-spacing:.32em;fill:var(--green);text-transform:uppercase}
-.badge::after{content:"";position:absolute;inset:38%;border-radius:50%;background:var(--green)}
+.badge{background:var(--cream);border-radius:50%}
+.badge::after{content:"";position:absolute;inset:31%;background:url(images/gdas-emblem-green.png) center/contain no-repeat}
 @keyframes spin{to{transform:rotate(360deg)}}
 
 /* Packages */
@@ -189,9 +190,9 @@ section{position:relative}
 
 /* CTA */
 .cta{background:var(--green);color:#fff;text-align:center;padding:clamp(110px,14vw,170px) 0;overflow:hidden}
-.cta .ring{position:absolute;left:50%;top:50%;width:min(780px,120vw);aspect-ratio:1;transform:translate(-50%,-50%);pointer-events:none}
-.cta .ring circle{fill:none;stroke:rgba(255,255,255,.09)}
-.cta .ring g{transform-origin:50% 50%;animation:spin 90s linear infinite}
+.cta .mark{position:absolute;left:50%;top:50%;width:min(640px,110vw);aspect-ratio:1;margin:calc(min(640px,110vw)/-2) 0 0 calc(min(640px,110vw)/-2);pointer-events:none;transition:transform 1.2s var(--ease)}
+.cta .mark img{width:100%;height:100%;opacity:.07;animation:breathe 9s ease-in-out infinite}
+@keyframes breathe{0%,100%{transform:scale(1);opacity:.045}50%{transform:scale(1.04);opacity:.075}}
 .cta .eyebrow{color:var(--onGreen);opacity:.8}
 .cta h2{font-size:clamp(40px,5.6vw,72px);margin:18px auto 22px;max-width:14ch}
 .cta h2 em{font-style:italic}
@@ -458,7 +459,7 @@ section{position:relative}
 
 <!-- CTA -->
 <section class="cta" id="book">
-  <svg class="ring" viewBox="0 0 400 400" aria-hidden="true"><g><circle cx="200" cy="200" r="198"/><circle cx="200" cy="200" r="160" stroke-dasharray="2 6"/><circle cx="200" cy="200" r="120"/></g></svg>
+  <div class="mark" id="ctaMark" aria-hidden="true"><img src="images/gdas-emblem-cream.png" alt="" loading="lazy"></div>
   <div class="wrap">
     <div class="eyebrow rv">Begin Your Story</div>
     <h2 class="rv d1">Let’s Plan Your Day <em>Together</em></h2>
@@ -510,6 +511,14 @@ section{position:relative}
     function step(t){ if(!t0) t0=t; var k=Math.min((t-t0)/1400,1); el.textContent=Math.round(end*(1-Math.pow(1-k,3))); if(k<1) requestAnimationFrame(step); }
     requestAnimationFrame(step);
   }
+
+  // Emblem in the closing section follows the mouse gently
+  var cta = document.getElementById('book'), mark = document.getElementById('ctaMark');
+  if (!reduce && cta && mark) cta.addEventListener('mousemove', function(e){
+    var r = cta.getBoundingClientRect();
+    var x = ((e.clientX - r.left) / r.width - .5) * 30, y = ((e.clientY - r.top) / r.height - .5) * 30;
+    mark.style.transform = 'translate3d(' + x.toFixed(1) + 'px,' + y.toFixed(1) + 'px,0)';
+  });
 
   // Package buttons prefill the enquiry email
   document.querySelectorAll('[data-pkg]').forEach(function(a){
