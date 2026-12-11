@@ -20,7 +20,7 @@ The page then goes live at `https://ayie2906.github.io/wedding/`.
 ## Motion
 
 - Petals drift over the hero photo, which slowly zooms; the title rises in line by line
-- Highlights ticker scrolls under the hero
+- Still highlights band under the hero (four items fade in)
 - Sections fade up on scroll, photos wipe in and drift with a light parallax, numbers count up, icons draw themselves
 - Package cards lift on hover; enhancement rows slide open
 - Header turns to frosted glass once the page is scrolled
