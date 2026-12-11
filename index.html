@@ -148,16 +148,49 @@ section{position:relative}
 .inc-icon path,.inc-icon circle{stroke-dasharray:200;stroke-dashoffset:200;transition:stroke-dashoffset 2.2s var(--ease)}
 .in .inc-icon path,.in .inc-icon circle{stroke-dashoffset:0}
 
-/* Gallery */
-.gallery{padding:clamp(100px,12vw,150px) 0 clamp(100px,12vw,150px)}
-.gal-head{text-align:center;margin-bottom:56px}
+/* Story */
+.story{padding:clamp(100px,12vw,150px) 0 clamp(60px,8vw,100px)}
+.gal-head{text-align:center;margin-bottom:clamp(50px,6vw,80px)}
 .gal-head h2{margin-top:16px}
 .gal-head h2 em,.split-copy h2 em{font-style:italic}
-.gal-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:18px;height:clamp(380px,42vw,560px)}
-.gal-grid figure{overflow:hidden;position:relative}
-.gal-grid img{width:100%;height:115%;object-fit:cover;transition:scale 1.4s var(--ease)}
-.gal-grid figure:hover img{scale:1.06}
-.g2{margin-top:60px}.g3{margin-bottom:60px}
+.moment{display:grid;grid-template-columns:1fr 1fr;gap:clamp(40px,8vw,120px);align-items:center;margin-bottom:clamp(70px,9vw,120px)}
+.moment figure{position:relative;overflow:hidden;aspect-ratio:4/5;max-width:470px;width:100%;justify-self:end;background:var(--green)}
+.moment.flip figure{order:2;justify-self:start}
+.moment figure img{position:absolute;inset:-6% 0 auto;width:100%;height:115%;object-fit:cover}
+.m-copy{max-width:380px}
+.moment.flip .m-copy{justify-self:end}
+.m-num{display:block;font-family:var(--serif);font-style:italic;font-size:64px;line-height:1;color:var(--gold);opacity:.85}
+.m-copy h3{font-size:clamp(32px,3.4vw,44px);margin:14px 0 16px}
+.m-copy p{color:var(--muted);font-size:17px}
+
+/* Full-bleed photo band */
+.bleed{position:relative;height:clamp(460px,80vh,820px);overflow:hidden;display:flex;align-items:flex-start;justify-content:center;color:#fff;text-align:center}
+.bleed img{position:absolute;inset:-10% 0 auto;width:100%;height:120%;object-fit:cover}
+.bleed::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.42),rgba(0,0,0,0) 45%)}
+.bleed-copy{position:relative;z-index:2;padding-top:clamp(40px,8vh,90px)}
+.bleed-copy p{font-family:var(--serif);font-size:clamp(26px,3.2vw,44px);line-height:1.25;font-weight:300;text-shadow:0 1px 18px rgba(0,0,0,.25)}
+
+/* Gallery */
+.gallery{padding:clamp(100px,12vw,150px) 0}
+.masonry{columns:3;column-gap:16px}
+.masonry figure{break-inside:avoid;margin:0 0 16px;overflow:hidden}
+.masonry button{display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in;overflow:hidden}
+.masonry img{width:100%;height:auto;transition:scale 1.3s var(--ease),filter .6s}
+.masonry button:hover img{scale:1.05}
+.masonry button:focus-visible{outline:2px solid var(--green);outline-offset:3px}
+
+/* Lightbox */
+.lightbox{position:fixed;inset:0;z-index:100;background:rgba(20,24,16,.94);display:flex;align-items:center;justify-content:center;opacity:0;transition:opacity .4s}
+.lightbox.open{opacity:1}
+.lightbox[hidden]{display:none}
+.lightbox img{max-width:88vw;max-height:84vh;object-fit:contain;transform:scale(.97);transition:transform .5s var(--ease),opacity .3s}
+.lightbox.open img{transform:none}
+.lightbox button{position:absolute;background:none;border:0;color:var(--onGreen);cursor:pointer;font:300 44px/1 var(--serif);padding:14px 18px;opacity:.75;transition:opacity .3s}
+.lightbox button:hover{opacity:1}
+.lb-close{top:14px;right:18px}
+.lb-prev{left:10px;top:50%;transform:translateY(-50%)}
+.lb-next{right:10px;top:50%;transform:translateY(-50%)}
+.lb-count{position:absolute;bottom:22px;left:0;right:0;text-align:center;color:var(--onGreen);font-size:11px;letter-spacing:.3em;opacity:.7}
 
 /* Split banner */
 .split{display:grid;grid-template-columns:1fr 1fr;min-height:560px}
@@ -218,6 +251,12 @@ section{position:relative}
   .pk-grid,.inc-grid{grid-template-columns:1fr}
   .inc,.inc+.inc{padding:36px 0 26px;border-left:0;border-bottom:1px solid var(--line)}
   .enh-side{position:static}
+  .moment,.moment.flip{grid-template-columns:1fr;gap:28px}
+  .moment figure,.moment.flip figure{order:0;justify-self:stretch;max-width:none}
+  .moment.flip .m-copy{justify-self:start}
+  .m-num{font-size:48px}
+  .masonry{columns:2;column-gap:10px}
+  .masonry figure{margin-bottom:10px}
   .band-grid{grid-template-columns:1fr 1fr;row-gap:30px}
   .band-item:nth-child(3){border-left:0}
   .band-item{padding:4px 14px}
@@ -404,6 +443,40 @@ section{position:relative}
   </div>
 </section>
 
+<!-- STORY -->
+<section class="story">
+  <div class="wrap">
+    <div class="gal-head">
+      <div class="eyebrow rv">From First Step to Last Dance</div>
+      <h2 class="rv d1">Your Day, <em>Unfolding</em></h2>
+    </div>
+    <div class="moment">
+      <figure class="mask"><img data-px src="images/wedding-arrival-procession.jpg" alt="Bride and groom arriving through the tropical gardens with Balinese dancers" loading="lazy"></figure>
+      <div class="m-copy"><span class="m-num rv">01</span><h3 class="rv d1">The Arrival</h3><p class="rv d2">Step into your celebration through the tropical gardens, with the people who matter most beside you.</p></div>
+    </div>
+    <div class="moment flip">
+      <figure class="mask"><img data-px src="images/wedding-ring-exchange.jpg" alt="Ring exchange beneath a flower-dressed arch by the rice fields" loading="lazy"></figure>
+      <div class="m-copy"><span class="m-num rv">02</span><h3 class="rv d1">The Vows</h3><p class="rv d2">Promise forever beneath a flower-dressed arch, with the rice fields of Ubud as your witness.</p></div>
+    </div>
+    <div class="moment">
+      <figure class="mask"><img data-px src="images/wedding-petal-toss.jpg" alt="Newlyweds laughing as petals are thrown over them" loading="lazy"></figure>
+      <div class="m-copy"><span class="m-num rv">03</span><h3 class="rv d1">The Celebration</h3><p class="rv d2">Petals in the air and laughter all around — the very first moments of married life.</p></div>
+    </div>
+    <div class="moment flip">
+      <figure class="mask"><img data-px src="images/wedding-couple-palm.jpg" alt="Groom embracing the bride beneath a palm tree" loading="lazy"></figure>
+      <div class="m-copy"><span class="m-num rv">04</span><h3 class="rv d1">Just the Two of You</h3><p class="rv d2">Slip away to the gardens for quiet moments together before your evening begins.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- FULL-BLEED -->
+<section class="bleed">
+  <img data-px src="images/wedding-vows-umbrellas.jpg" alt="Couple exchanging vows between Balinese ceremonial umbrellas by the rice fields" loading="lazy">
+  <div class="bleed-copy wrap">
+    <p class="rv">Every detail gently held.<br><em>Every moment entirely yours.</em></p>
+  </div>
+</section>
+
 <!-- GALLERY -->
 <section class="gallery">
   <div class="wrap">
@@ -411,13 +484,28 @@ section{position:relative}
       <div class="eyebrow rv">Moments From the Garden</div>
       <h2 class="rv d1">A Glimpse of <em>Your Day</em></h2>
     </div>
-    <div class="gal-grid">
-      <figure class="g1 rv"><img data-px src="images/wedding-aisle.jpg" alt="Aisle florals of hydrangea, pine and white tulips beside Tiffany chairs" loading="lazy"></figure>
-      <figure class="g2 rv d1"><img data-px src="images/wedding-arch-detail.jpg" alt="Close-up of the wedding arch with green drapery and white orchids" loading="lazy"></figure>
-      <figure class="g3 rv d2"><img data-px src="images/wedding-table-garland.jpg" alt="Cascading floral garland on a sage velvet dinner table" loading="lazy"></figure>
+    <div class="masonry">
+      <figure class="rv"><button type="button" aria-label="View larger: Garden ceremony set-up with floral arch and aisle"><img src="images/wedding-ceremony-garden.jpg" alt="Garden ceremony set-up with floral arch and aisle" loading="lazy"></button></figure>
+      <figure class="rv d1"><button type="button" aria-label="View larger: Bride and groom arriving with Balinese dancers and white umbrellas"><img src="images/wedding-procession-portrait.jpg" alt="Bride and groom arriving with Balinese dancers and white umbrellas" loading="lazy"></button></figure>
+      <figure class="rv d2"><button type="button" aria-label="View larger: Petal aisle lined with white flowers under a blue sky"><img src="images/wedding-aisle-blue-sky.jpg" alt="Petal aisle lined with white flowers under a blue sky" loading="lazy"></button></figure>
+      <figure class="rv"><button type="button" aria-label="View larger: Bride placing the ring on the groom’s finger beneath the arch"><img src="images/wedding-ring-exchange.jpg" alt="Bride placing the ring on the groom’s finger beneath the arch" loading="lazy"></button></figure>
+      <figure class="rv d1"><button type="button" aria-label="View larger: Bride and groom running hand in hand across the garden lawn"><img src="images/wedding-couple-lawn.jpg" alt="Bride and groom running hand in hand across the garden lawn" loading="lazy"></button></figure>
+      <figure class="rv d2"><button type="button" aria-label="View larger: Wedding arch with green drapery and white orchids"><img src="images/wedding-arch-detail.jpg" alt="Wedding arch with green drapery and white orchids" loading="lazy"></button></figure>
+      <figure class="rv"><button type="button" aria-label="View larger: Wedding procession along the garden boardwalk"><img src="images/wedding-procession-boardwalk.jpg" alt="Wedding procession along the garden boardwalk" loading="lazy"></button></figure>
+      <figure class="rv d1"><button type="button" aria-label="View larger: Cascading floral garland on a sage velvet dinner table"><img src="images/wedding-table-garland.jpg" alt="Cascading floral garland on a sage velvet dinner table" loading="lazy"></button></figure>
+      <figure class="rv d2"><button type="button" aria-label="View larger: Bride and groom laughing on a stone path through the gardens"><img src="images/wedding-couple-path.jpg" alt="Bride and groom laughing on a stone path through the gardens" loading="lazy"></button></figure>
+      <figure class="rv"><button type="button" aria-label="View larger: Aisle florals of hydrangea, pine and white tulips"><img src="images/wedding-aisle.jpg" alt="Aisle florals of hydrangea, pine and white tulips" loading="lazy"></button></figure>
     </div>
   </div>
 </section>
+
+<div class="lightbox" id="lb" role="dialog" aria-modal="true" aria-label="Photo viewer" hidden>
+  <button class="lb-close" aria-label="Close">×</button>
+  <button class="lb-prev" aria-label="Previous photo">‹</button>
+  <img alt="">
+  <button class="lb-next" aria-label="Next photo">›</button>
+  <div class="lb-count"></div>
+</div>
 
 <!-- SPLIT -->
 <section class="split">
@@ -509,7 +597,7 @@ section{position:relative}
   var ioMask = new IntersectionObserver(function(es){
     es.forEach(function(e){ if (!e.isIntersecting) return; e.target.querySelectorAll('.mask').forEach(function(m){ m.classList.add('in'); }); ioMask.unobserve(e.target); });
   }, {threshold:.1});
-  document.querySelectorAll('.intro-photos').forEach(function(el){ ioMask.observe(el); });
+  document.querySelectorAll('.intro-photos,.moment').forEach(function(el){ ioMask.observe(el); });
 
   function countUp(el){
     if (reduce) return;
@@ -535,6 +623,22 @@ section{position:relative}
       document.querySelector('.cta .contact a').href = b.href;
     });
   });
+
+  // Gallery lightbox
+  var lb = document.getElementById('lb'), lbImg = lb.querySelector('img'), lbCount = lb.querySelector('.lb-count');
+  var shots = Array.prototype.slice.call(document.querySelectorAll('.masonry img')), cur = 0, lastFocus;
+  function show(i){ cur = (i + shots.length) % shots.length; lbImg.src = shots[cur].src; lbImg.alt = shots[cur].alt; lbCount.textContent = (cur+1) + ' / ' + shots.length; }
+  function openLb(i){ lastFocus = document.activeElement; show(i); lb.hidden = false; requestAnimationFrame(function(){ lb.classList.add('open'); }); document.body.style.overflow = 'hidden'; lb.querySelector('.lb-close').focus(); }
+  function closeLb(){ lb.classList.remove('open'); document.body.style.overflow = ''; setTimeout(function(){ lb.hidden = true; }, 400); if (lastFocus) lastFocus.focus(); }
+  shots.forEach(function(img,i){ img.parentElement.addEventListener('click', function(){ openLb(i); }); });
+  lb.querySelector('.lb-close').addEventListener('click', closeLb);
+  lb.querySelector('.lb-prev').addEventListener('click', function(e){ e.stopPropagation(); show(cur-1); });
+  lb.querySelector('.lb-next').addEventListener('click', function(e){ e.stopPropagation(); show(cur+1); });
+  lb.addEventListener('click', function(e){ if (e.target === lb) closeLb(); });
+  document.addEventListener('keydown', function(e){ if (lb.hidden) return; if (e.key==='Escape') closeLb(); if (e.key==='ArrowLeft') show(cur-1); if (e.key==='ArrowRight') show(cur+1); });
+  var tx = null;
+  lb.addEventListener('touchstart', function(e){ tx = e.touches[0].clientX; }, {passive:true});
+  lb.addEventListener('touchend', function(e){ if (tx===null) return; var dx = e.changedTouches[0].clientX - tx; if (Math.abs(dx) > 40) show(cur + (dx < 0 ? 1 : -1)); tx = null; });
 
   // Drifting petals in the hero
   if (reduce) return;

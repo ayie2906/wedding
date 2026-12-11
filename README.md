@@ -23,6 +23,8 @@ The page then goes live at `https://ayie2906.github.io/wedding/`.
 - Still highlights band under the hero (four items fade in)
 - Sections fade up on scroll, photos wipe in and drift with a light parallax, numbers count up, icons draw themselves
 - Package cards lift on hover; enhancement rows slide open
+- "Your Day, Unfolding" story photos wipe in as you scroll; the full-width vows photo drifts with parallax
+- Gallery photos open full screen (arrows, swipe on phones, Esc to close)
 - GDAS emblem breathes softly behind the closing section and follows the mouse; it also sits at the centre of the turning badge by the intro photos
 - No header or footer of its own: the page sits inside gdasbali.com's menu and footer
 - All motion is switched off for visitors who set "reduce motion" on their device
