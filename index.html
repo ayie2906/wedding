@@ -1,0 +1,650 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Intimate Weddings in Ubud | GDAS Bali – Health and Wellness Resort</title>
+<meta name="description" content="Intimate wedding packages at GDAS Bali, Ubud. 3 days / 2 nights with accommodation, a styled ceremony, dinner, spa time and a dedicated planning team.">
+<meta name="theme-color" content="#EDEFE5">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --cream:#EDEFE5; --paper:#F5F6F0; --green:#475638; --deep:#475638; --brown:#603813; --ink:#000000;
+  --muted:rgba(0,0,0,.62); --line:rgba(71,86,56,.22); --gold:#603813; --onGreen:#EDEFE5;
+  --serif:'Cormorant Garamond',Georgia,serif; --sans:'Jost',system-ui,sans-serif;
+  --ease:cubic-bezier(.22,.61,.36,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--cream);color:var(--ink);font-family:var(--sans);font-weight:300;font-size:16px;line-height:1.7;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1180px,90vw);margin:0 auto}
+.eyebrow{font-size:11.5px;letter-spacing:.28em;text-transform:uppercase;font-weight:400;color:var(--green)}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.08;letter-spacing:-.005em}
+h2{font-size:clamp(34px,4.4vw,54px)}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 30px;font:400 12px/1 var(--sans);letter-spacing:.18em;text-transform:uppercase;border:1px solid currentColor;position:relative;overflow:hidden;transition:color .5s var(--ease),border-color .5s;cursor:pointer;background:none}
+.btn::before{content:"";position:absolute;inset:0;background:currentColor;transform:scaleX(0);transform-origin:right;transition:transform .55s var(--ease);z-index:-1}
+.btn span{position:relative}
+.btn-solid{background:#fff;color:var(--green);border-color:#fff}
+.btn-solid::before{background:var(--deep)}
+.btn-solid:hover{color:#fff;border-color:var(--deep)}
+.btn-ghost{color:#fff;border-color:rgba(255,255,255,.55)}
+.btn-ghost::before{background:#fff}
+.btn-ghost:hover{color:var(--green);border-color:#fff}
+.btn:hover::before{transform:scaleX(1);transform-origin:left}
+.btn .arr{transition:transform .4s var(--ease)}
+.btn:hover .arr{transform:translateX(4px)}
+
+/* Header */
+header{position:fixed;inset:0 0 auto;z-index:50;transition:background .5s,backdrop-filter .5s,padding .5s,box-shadow .5s;padding:22px 0}
+header.solid{background:rgba(237,239,229,.82);backdrop-filter:blur(14px) saturate(1.2);-webkit-backdrop-filter:blur(14px) saturate(1.2);padding:12px 0;box-shadow:0 1px 0 var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:24px}
+.brand{font-family:var(--serif);font-size:24px;letter-spacing:.14em;color:#fff;transition:color .5s;white-space:nowrap}
+.brand small{display:block;font:400 9px/1 var(--sans);letter-spacing:.32em;opacity:.75;margin-top:3px}
+header.solid .brand,header.solid .menu a{color:var(--ink)}
+.menu{display:flex;gap:26px;list-style:none}
+.menu a{color:#fff;font-size:12.5px;letter-spacing:.08em;position:relative;transition:color .5s}
+.menu a::after{content:"";position:absolute;left:0;bottom:-5px;height:1px;width:100%;background:currentColor;transform:scaleX(0);transform-origin:right;transition:transform .45s var(--ease)}
+.menu a:hover::after,.menu a.on::after{transform:scaleX(1);transform-origin:left}
+.nav .btn{padding:11px 20px;font-size:11px}
+header:not(.solid) .nav .btn{color:#fff}
+header:not(.solid) .nav .btn::before{background:#fff}
+header:not(.solid) .nav .btn:hover{color:var(--green)}
+header.solid .nav .btn{color:var(--green)}
+header.solid .nav .btn:hover{color:#fff}
+header.solid .nav .btn::before{background:var(--green)}
+.burger{display:none;background:none;border:0;width:30px;height:20px;position:relative;cursor:pointer}
+.burger i{position:absolute;left:0;right:0;height:1px;background:#fff;transition:.4s}
+.burger i:nth-child(1){top:2px}.burger i:nth-child(2){top:10px}.burger i:nth-child(3){top:18px}
+header.solid .burger i{background:var(--ink)}
+
+/* Hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;color:#fff;overflow:hidden;background:var(--deep)}
+.hero-media{position:absolute;inset:-6% 0 0;will-change:transform}
+.hero-media .ph{position:absolute;inset:0}
+.hero-media img{width:100%;height:100%;object-fit:cover;animation:kenburns 22s var(--ease) infinite alternate}
+@keyframes kenburns{from{transform:scale(1.04)}to{transform:scale(1.14) translate(-1.5%,-1%)}}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.72) 0%,rgba(0,0,0,.5) 45%,rgba(0,0,0,.15) 100%),linear-gradient(0deg,rgba(0,0,0,.45),transparent 50%),linear-gradient(180deg,rgba(0,0,0,.35),transparent 30%)}
+.hero-inner{position:relative;z-index:3;padding:0 0 clamp(70px,12vh,130px)}
+.hero .eyebrow{color:rgba(255,255,255,.82)}
+.hero h1{font-size:clamp(48px,7.4vw,104px);font-weight:300;margin:22px 0 26px;max-width:13ch}
+.hero h1 .ln{display:block;overflow:hidden;padding-bottom:.06em}
+.hero h1 .ln span{display:inline-block;transform:translateY(105%);animation:rise 1.3s var(--ease) forwards}
+.hero h1 .ln:nth-child(2) span{animation-delay:.18s}
+.hero h1 em{font-style:italic;font-weight:300}
+.hero p.lead{max-width:470px;font-size:17px;color:rgba(255,255,255,.86);opacity:0;animation:fade 1.2s .7s var(--ease) forwards}
+.hero .ctas{display:flex;gap:14px;flex-wrap:wrap;margin-top:36px;opacity:0;animation:fade 1.2s .95s var(--ease) forwards}
+.hero .eyebrow{opacity:0;animation:fade 1s .1s forwards}
+@keyframes rise{to{transform:none}}
+@keyframes fade{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+.scroll-cue{position:absolute;right:5vw;bottom:44px;z-index:3;display:flex;flex-direction:column;align-items:center;gap:12px;font-size:10px;letter-spacing:.3em;text-transform:uppercase;color:rgba(255,255,255,.7);writing-mode:vertical-rl}
+.scroll-cue::after{content:"";width:1px;height:70px;background:linear-gradient(rgba(255,255,255,.8),transparent);animation:cue 2.4s var(--ease) infinite;transform-origin:top}
+@keyframes cue{0%{transform:scaleY(0)}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+canvas#petals{position:absolute;inset:0;z-index:2;pointer-events:none}
+
+/* Photo placeholders — replace with real <img> */
+.ph{background:radial-gradient(120% 90% at 70% 30%,#5A6A49 0%,#475638 60%,#3A472E 100%);display:flex;align-items:center;justify-content:center;color:rgba(255,255,255,.55);font-size:11px;letter-spacing:.3em;text-transform:uppercase;overflow:hidden;position:relative}
+.ph::before{content:"";position:absolute;inset:-50%;background:radial-gradient(circle at 50% 50%,rgba(255,255,255,.14),transparent 40%);animation:drift 14s ease-in-out infinite alternate}
+@keyframes drift{from{transform:translate(-12%,-8%)}to{transform:translate(14%,10%)}}
+.ph svg{position:absolute;width:70%;max-width:420px;opacity:.16}
+.ph b{position:relative;font-weight:400}
+
+/* Ticker */
+.ticker{background:var(--green);color:var(--onGreen);overflow:hidden;padding:18px 0;border-top:1px solid rgba(255,255,255,.08)}
+.ticker-track{display:flex;gap:48px;width:max-content;animation:tick 48s linear infinite;font-family:var(--serif);font-size:21px;font-style:italic;white-space:nowrap}
+.ticker-track span::after{content:"✦";font-style:normal;font-size:11px;margin-left:48px;color:var(--onGreen);vertical-align:middle}
+@keyframes tick{to{transform:translateX(-50%)}}
+
+/* Intro */
+section{position:relative}
+.intro{padding:clamp(100px,14vw,170px) 0 clamp(80px,10vw,120px)}
+.intro-grid{display:grid;grid-template-columns:1.05fr 1fr;gap:clamp(40px,7vw,110px);align-items:center}
+.intro h2{margin:18px 0 28px}
+.intro h2 em{font-style:italic;color:var(--green)}
+.intro p{color:var(--muted);font-size:17px;max-width:520px}
+.facts{display:flex;gap:44px;margin-top:44px;padding-top:30px;border-top:1px solid var(--line)}
+.facts div{font-family:var(--serif);font-size:44px;line-height:1;color:var(--green)}
+.facts small{display:block;font:400 11px/1.5 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--muted);margin-top:10px}
+.intro-photos{position:relative;height:clamp(420px,46vw,600px)}
+.intro-photos .ph{position:absolute;overflow:hidden}
+.intro-photos .p1{inset:0 22% 14% 0}
+.intro-photos .p2{width:46%;height:52%;right:0;bottom:0;border:10px solid var(--cream)}
+.intro-photos .ph img{position:absolute;inset:-5% 0 auto;width:100%;height:115%;object-fit:cover}
+.intro-photos .ph{background:var(--green)}
+.badge{position:absolute;left:-28px;bottom:6%;width:118px;height:118px;z-index:2}
+.badge svg{width:100%;height:100%;animation:spin 26s linear infinite}
+.badge text{font:400 9.6px var(--sans);letter-spacing:.32em;fill:var(--green);text-transform:uppercase}
+.badge::after{content:"";position:absolute;inset:38%;border-radius:50%;background:var(--green)}
+@keyframes spin{to{transform:rotate(360deg)}}
+
+/* Packages */
+.packages{padding:20px 0 clamp(100px,12vw,150px)}
+.pk-head{text-align:center;margin-bottom:60px}
+.pk-head h2{margin-top:16px}
+.pk-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;align-items:stretch}
+.pk{background:var(--paper);border:1px solid var(--line);padding:46px 38px 40px;display:flex;flex-direction:column;position:relative;transition:transform .6s var(--ease),box-shadow .6s var(--ease)}
+.pk:hover{transform:translateY(-8px);box-shadow:0 30px 60px -30px rgba(47,56,38,.35)}
+.pk .tag{position:absolute;top:0;left:50%;transform:translate(-50%,-50%);background:var(--gold);color:#fff;font-size:10px;letter-spacing:.24em;text-transform:uppercase;padding:7px 14px;white-space:nowrap}
+.pk .num{font-family:var(--serif);font-size:15px;color:var(--gold);letter-spacing:.1em}
+.pk h3{font-size:31px;margin:12px 0 6px}
+.pk .for{font-size:13px;color:var(--muted)}
+.pk .price{font-family:var(--serif);font-size:38px;line-height:1;margin:30px 0 4px;color:var(--green);display:flex;align-items:baseline;gap:8px}
+.pk .price small{font:400 11px var(--sans);letter-spacing:.22em;color:var(--muted)}
+.pk .cur{font-size:18px}
+.pk .stay{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);padding-bottom:26px;border-bottom:1px solid var(--line);margin-bottom:24px}
+.pk ul{list-style:none;flex:1;display:grid;gap:12px;align-content:start}
+.pk li{font-size:14.5px;padding-left:24px;position:relative;line-height:1.55}
+.pk li::before{content:"";position:absolute;left:0;top:.62em;width:12px;height:1px;background:var(--gold)}
+.pk .btn{margin-top:34px;justify-content:center;color:var(--green)}
+.pk .btn::before{background:var(--green)}
+.pk .btn:hover{color:#fff}
+.pk.feature{background:var(--green);color:#fff;border-color:var(--green)}
+.pk.feature .price,.pk.feature h3{color:#fff}
+.pk.feature .for,.pk.feature .stay,.pk.feature .price small{color:rgba(255,255,255,.7)}
+.pk.feature .stay{border-color:rgba(255,255,255,.2)}
+.pk.feature .num{color:var(--onGreen)}
+.pk.feature li::before{background:var(--onGreen)}
+.pk.feature .btn{color:#fff}
+.pk.feature .btn::before{background:#fff}
+.pk.feature .btn:hover{color:var(--green)}
+
+/* Included */
+.included{background:var(--paper);padding:clamp(100px,12vw,150px) 0}
+.inc-top{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:end;margin-bottom:70px}
+.inc-top p{color:var(--muted);max-width:440px;justify-self:end}
+.inc-grid{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line)}
+.inc{padding:44px 38px 10px 0;position:relative}
+.inc+.inc{padding-left:38px;border-left:1px solid var(--line)}
+.inc .idx{font-family:var(--serif);font-style:italic;font-size:15px;color:var(--gold)}
+.inc h3{font-size:30px;margin:8px 0 22px}
+.inc ul{list-style:none;display:grid;gap:11px}
+.inc li{font-size:14.5px;color:var(--muted);padding-left:22px;position:relative}
+.inc li::before{content:"";position:absolute;left:0;top:.7em;width:5px;height:5px;border:1px solid var(--green);transform:rotate(45deg)}
+.inc-icon{width:44px;height:44px;margin-bottom:18px;color:var(--green)}
+.inc-icon path,.inc-icon circle{stroke-dasharray:200;stroke-dashoffset:200;transition:stroke-dashoffset 2.2s var(--ease)}
+.in .inc-icon path,.in .inc-icon circle{stroke-dashoffset:0}
+
+/* Gallery */
+.gallery{padding:clamp(100px,12vw,150px) 0 clamp(100px,12vw,150px)}
+.gal-head{text-align:center;margin-bottom:56px}
+.gal-head h2{margin-top:16px}
+.gal-head h2 em,.split-copy h2 em{font-style:italic}
+.gal-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:18px;height:clamp(380px,42vw,560px)}
+.gal-grid figure{overflow:hidden;position:relative}
+.gal-grid img{width:100%;height:115%;object-fit:cover;transition:scale 1.4s var(--ease)}
+.gal-grid figure:hover img{scale:1.06}
+.g2{margin-top:60px}.g3{margin-bottom:60px}
+
+/* Split banner */
+.split{display:grid;grid-template-columns:1fr 1fr;min-height:560px}
+.split .ph{min-height:420px}
+.split .ph img{position:absolute;inset:-7% 0 auto;width:100%;height:115%;object-fit:cover}
+.split-copy{background:var(--deep);color:#fff;padding:clamp(60px,8vw,110px);display:flex;flex-direction:column;justify-content:center}
+.split-copy .eyebrow{color:var(--onGreen);opacity:.8}
+.split-copy h2{margin:18px 0 22px}
+.split-copy p{color:rgba(255,255,255,.75);max-width:440px}
+.steps{list-style:none;margin-top:38px;display:grid;gap:18px;counter-reset:s}
+.steps li{display:grid;grid-template-columns:42px 1fr;align-items:baseline;font-size:15px;color:rgba(255,255,255,.85);counter-increment:s}
+.steps li::before{content:"0" counter(s);font-family:var(--serif);font-size:22px;color:var(--onGreen)}
+
+/* Enhancements */
+.enh{padding:clamp(100px,12vw,150px) 0}
+.enh-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(40px,7vw,100px)}
+.enh-side h2{margin:16px 0 22px}
+.enh-side p{color:var(--muted);max-width:340px}
+.enh-side .note{margin-top:30px;font-size:13px;padding:18px 20px;border-left:2px solid var(--gold);background:var(--paper);color:var(--muted)}
+.enh-side{position:sticky;top:120px;align-self:start}
+.enh-list{list-style:none;border-top:1px solid var(--ink)}
+.enh-list li{display:flex;justify-content:space-between;align-items:baseline;gap:20px;padding:22px 4px;border-bottom:1px solid var(--line);position:relative;transition:padding .45s var(--ease)}
+.enh-list li::before{content:"";position:absolute;inset:0;background:var(--paper);transform:scaleY(0);transform-origin:bottom;transition:transform .45s var(--ease);z-index:-1}
+.enh-list li:hover{padding-left:18px;padding-right:18px}
+.enh-list li:hover::before{transform:scaleY(1)}
+.enh-list .n{font-family:var(--serif);font-size:22px}
+.enh-list .n small{display:block;font:300 13px var(--sans);color:var(--muted);margin-top:2px}
+.enh-list .v{font-size:14px;letter-spacing:.06em;white-space:nowrap;color:var(--green)}
+.enh-list .v b{font-weight:400}
+
+/* CTA */
+.cta{background:var(--green);color:#fff;text-align:center;padding:clamp(110px,14vw,170px) 0;overflow:hidden}
+.cta .ring{position:absolute;left:50%;top:50%;width:min(780px,120vw);aspect-ratio:1;transform:translate(-50%,-50%);pointer-events:none}
+.cta .ring circle{fill:none;stroke:rgba(255,255,255,.09)}
+.cta .ring g{transform-origin:50% 50%;animation:spin 90s linear infinite}
+.cta .eyebrow{color:var(--onGreen);opacity:.8}
+.cta h2{font-size:clamp(40px,5.6vw,72px);margin:18px auto 22px;max-width:14ch}
+.cta h2 em{font-style:italic}
+.cta p{color:rgba(255,255,255,.78);max-width:520px;margin:0 auto}
+.cta .contact{display:flex;justify-content:center;gap:34px;flex-wrap:wrap;margin:34px 0 40px;font-size:14px;letter-spacing:.06em}
+.cta .contact a{border-bottom:1px solid rgba(255,255,255,.3);padding-bottom:3px;transition:border-color .3s}
+.cta .contact a:hover{border-color:#fff}
+.cta .wrap{position:relative;z-index:2}
+
+/* Footer */
+footer{background:var(--deep);border-top:1px solid rgba(237,239,229,.18);color:rgba(255,255,255,.72);padding:80px 0 34px;font-size:14px}
+.f-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:48px}
+footer h4{font:400 11px var(--sans);letter-spacing:.26em;text-transform:uppercase;color:#fff;margin-bottom:20px}
+footer ul{list-style:none;display:grid;gap:9px}
+footer a:hover{color:#fff}
+footer .brand{color:#fff;margin-bottom:18px;display:inline-block}
+.f-news{display:flex;border-bottom:1px solid rgba(255,255,255,.35);margin-top:6px}
+.f-news input{flex:1;background:none;border:0;color:#fff;font:300 14px var(--sans);padding:10px 0;outline:none}
+.f-news input::placeholder{color:rgba(255,255,255,.5)}
+.f-news button{background:none;border:0;color:#fff;font-size:18px;cursor:pointer;transition:transform .3s}
+.f-news button:hover{transform:translateX(4px)}
+.f-bottom{margin-top:64px;padding-top:26px;border-top:1px solid rgba(255,255,255,.12);display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font-size:12px;color:rgba(255,255,255,.5)}
+.social{display:flex;gap:16px;flex-wrap:wrap}
+
+/* Reveal */
+.rv{opacity:0;transform:translateY(34px);transition:opacity 1.1s var(--ease),transform 1.1s var(--ease)}
+.rv.in{opacity:1;transform:none}
+.rv.d1{transition-delay:.12s}.rv.d2{transition-delay:.24s}.rv.d3{transition-delay:.36s}
+.mask{clip-path:inset(0 0 100% 0);transition:clip-path 1.5s var(--ease)}
+.mask.in{clip-path:inset(0 0 0 0)}
+
+/* Responsive */
+@media (max-width:1080px){
+  .menu{display:none}.burger{display:block}.nav>.btn{display:none}
+  .menu.open{display:flex;position:fixed;inset:0;flex-direction:column;justify-content:center;align-items:center;gap:22px;background:var(--green);z-index:-1}
+  .menu.open a{color:#fff!important;font-family:var(--serif);font-size:28px;letter-spacing:0}
+}
+@media (max-width:900px){
+  .intro-grid,.inc-top,.split,.enh-grid{grid-template-columns:1fr}
+  .inc-top p{justify-self:start}
+  .pk-grid,.inc-grid{grid-template-columns:1fr}
+  .inc,.inc+.inc{padding:36px 0 26px;border-left:0;border-bottom:1px solid var(--line)}
+  .enh-side{position:static}
+  .gal-grid{grid-template-columns:1fr 1fr;height:auto}
+  .gal-grid figure{height:300px;margin:0}
+  .g1{grid-column:1/-1}
+  .f-grid{grid-template-columns:1fr 1fr}
+  .badge{left:auto;right:8px;bottom:-30px;width:96px;height:96px}
+  .scroll-cue{display:none}
+}
+@media (max-width:560px){
+  .f-grid{grid-template-columns:1fr}
+  .facts{gap:26px}.facts div{font-size:36px}
+  .pk{padding:40px 26px 32px}
+  .enh-list .n{font-size:19px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .rv,.mask{opacity:1;transform:none;clip-path:none}
+  .hero h1 .ln span,.hero p.lead,.hero .ctas,.hero .eyebrow{transform:none;opacity:1}
+  canvas#petals{display:none}
+}
+</style>
+</head>
+<body>
+
+<header id="hdr">
+  <div class="wrap nav">
+    <a href="https://gdasbali.com/" class="brand" aria-label="GDAS Bali home">GDAS BALI<small>HEALTH &amp; WELLNESS RESORT</small></a>
+    <ul class="menu" id="menu">
+      <li><a href="https://gdasbali.com/">Living</a></li>
+      <li><a href="https://gdasbali.com/">Wellbeing</a></li>
+      <li><a href="https://gdasbali.com/">Dining</a></li>
+      <li><a href="https://gdasbali.com/">Experiences</a></li>
+      <li><a href="https://gdasbali.com/" class="on">Retreats &amp; Events</a></li>
+      <li><a href="https://gdasbali.com/">Exclusive Offers</a></li>
+      <li><a href="https://gdasbali.com/sustainability">Sustainability</a></li>
+    </ul>
+    <a href="#book" class="btn"><span>Book Your Wedding</span></a>
+    <button class="burger" id="burger" aria-label="Open menu"><i></i><i></i><i></i></button>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-media" id="heroMedia">
+    <img src="images/wedding-ceremony-garden.jpg" alt="Garden wedding ceremony set-up with a floral arch and aisle at GDAS Bali" fetchpriority="high">
+  </div>
+  <canvas id="petals"></canvas>
+  <div class="wrap hero-inner">
+    <div class="eyebrow">Retreats &amp; Events · Wedding</div>
+    <h1><span class="ln"><span>Intimate Weddings,</span></span><span class="ln"><span><em>Celebrated Slowly</em></span></span></h1>
+    <p class="lead">Exchange your vows surrounded by the gardens of GDAS Bali — just the two of you, or with the people who matter most. Unhurried, heartfelt, and entirely your own.</p>
+    <div class="ctas">
+      <a href="#packages" class="btn btn-solid"><span>View Packages</span></a>
+      <a href="#book" class="btn btn-ghost"><span>Book Your Wedding</span> <span class="arr">→</span></a>
+    </div>
+  </div>
+  <div class="scroll-cue">Scroll</div>
+</section>
+
+<div class="ticker" aria-hidden="true">
+  <div class="ticker-track">
+    <span>Flower aisle &amp; wedding arch</span><span>Prestige Pool Villa</span><span>Romantic dinner</span><span>Spa time for two</span><span>Dedicated planner</span><span>Garden ceremony</span><span>Bridal bouquet</span><span>Ubud, Bali</span>
+    <span>Flower aisle &amp; wedding arch</span><span>Prestige Pool Villa</span><span>Romantic dinner</span><span>Spa time for two</span><span>Dedicated planner</span><span>Garden ceremony</span><span>Bridal bouquet</span><span>Ubud, Bali</span>
+  </div>
+</div>
+
+<!-- INTRO -->
+<section class="intro">
+  <div class="wrap intro-grid">
+    <div>
+      <div class="eyebrow rv">Where Forever Begins</div>
+      <h2 class="rv d1">A Celebration Made <em>With Intention</em></h2>
+      <p class="rv d2">Slow down, breathe, and say “I do” in a place made for meaningful moments. Each package is a 3-day, 2-night stay that gathers your accommodation, a beautifully styled ceremony, an intimate dinner, time at the spa, and a dedicated planning team who care for every detail — so you can simply be present.</p>
+      <div class="facts rv d3">
+        <div><span data-count="3">3</span><small>Days</small></div>
+        <div><span data-count="2">2</span><small>Nights</small></div>
+        <div><span data-count="20">20</span><small>Guests, max.</small></div>
+      </div>
+    </div>
+    <div class="intro-photos">
+      <div class="ph p1 mask"><img data-px src="images/wedding-arch-chairs.jpg" alt="Wedding arch with white orchids beside the rice fields" loading="lazy"></div>
+      <div class="ph p2 mask"><img data-px src="images/wedding-white-florals.jpg" alt="White hydrangea and rose florals on the dinner table" loading="lazy"></div>
+      <div class="badge" aria-hidden="true">
+        <svg viewBox="0 0 120 120"><defs><path id="circ" d="M60,60 m-46,0 a46,46 0 1,1 92,0 a46,46 0 1,1 -92,0"/></defs><text><textPath href="#circ">Intimate Weddings · Ubud Bali · </textPath></text></svg>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PACKAGES -->
+<section class="packages" id="packages">
+  <div class="wrap">
+    <div class="pk-head">
+      <div class="eyebrow rv">Wedding Packages · 3 Days / 2 Nights · Prices Net</div>
+      <h2 class="rv d1">Choose Your Celebration</h2>
+    </div>
+    <div class="pk-grid">
+      <article class="pk rv">
+        <div class="num">I.</div>
+        <h3>Intimate Couple</h3>
+        <div class="for">For the bride and groom</div>
+        <div class="price"><span class="cur">IDR</span> 40.000.000 <small>NET</small></div>
+        <div class="stay">3 days · 2 nights</div>
+        <ul>
+          <li>2 nights in the Prestige Pool Villa, breakfast included</li>
+          <li>Ceremony and dinner decorations</li>
+          <li>Full wedding planner &amp; organiser service</li>
+          <li>1 × romantic dinner for two</li>
+          <li>1 × 60-minute massage</li>
+        </ul>
+        <a href="#book" data-pkg="Intimate Couple" class="btn"><span>Enquire</span> <span class="arr">→</span></a>
+      </article>
+      <article class="pk feature rv d1">
+        <div class="tag">Signature</div>
+        <div class="num">II.</div>
+        <h3>Intimate Wedding for 10</h3>
+        <div class="for">Up to 10 guests including the couple</div>
+        <div class="price"><span class="cur">IDR</span> 80.000.000 <small>NET</small></div>
+        <div class="stay">3 days · 2 nights</div>
+        <ul>
+          <li>2 nights in the Prestige Pool Villa for the couple, breakfast included</li>
+          <li>2 nights in 4 × Grand Deluxe Rooms for guests, breakfast included</li>
+          <li>Ceremony and dinner decorations, long or round tables</li>
+          <li>Full wedding planner &amp; organiser service</li>
+          <li>Set menu dinner for 10 guests</li>
+          <li>1 × 60-minute massage for the bride and groom</li>
+        </ul>
+        <a href="#book" data-pkg="Intimate Wedding for 10" class="btn"><span>Enquire</span> <span class="arr">→</span></a>
+      </article>
+      <article class="pk rv d2">
+        <div class="num">III.</div>
+        <h3>Intimate Wedding for 20</h3>
+        <div class="for">Up to 20 guests including the couple</div>
+        <div class="price"><span class="cur">IDR</span> 95.000.000 <small>NET</small></div>
+        <div class="stay">3 days · 2 nights</div>
+        <ul>
+          <li>2 nights in the Prestige Pool Villa for the couple, breakfast included</li>
+          <li>2 nights in 9 × Grand Deluxe Rooms for guests, breakfast included</li>
+          <li>Ceremony and dinner decorations, long or round tables</li>
+          <li>Full wedding planner &amp; organiser service</li>
+          <li>Set menu dinner for 20 guests</li>
+          <li>1 × 60-minute massage for the bride and groom</li>
+        </ul>
+        <a href="#book" data-pkg="Intimate Wedding for 20" class="btn"><span>Enquire</span> <span class="arr">→</span></a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- INCLUDED -->
+<section class="included">
+  <div class="wrap">
+    <div class="inc-top">
+      <div>
+        <div class="eyebrow rv">Every Detail, Gently Held</div>
+        <h2 class="rv d1">Included In Every Package</h2>
+      </div>
+      <p class="rv d2">From the first moodboard to the last dance, everything below comes with each of our wedding packages.</p>
+    </div>
+    <div class="inc-grid">
+      <div class="inc rv">
+        <svg class="inc-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1"><path d="M8 44V22a16 16 0 0 1 32 0v22"/><path d="M14 44V23a10 10 0 0 1 20 0v21"/><circle cx="24" cy="9" r="3"/></svg>
+        <div class="idx">i.</div>
+        <h3>The Ceremony</h3>
+        <ul>
+          <li>Flower aisle and wedding arch</li>
+          <li>Welcome signage</li>
+          <li>Blessing table with centrepiece</li>
+          <li>Table register and seating chart board</li>
+          <li>Personalised bridal bouquet and groom’s boutonnière</li>
+          <li>Decorated Tiffany chairs</li>
+        </ul>
+      </div>
+      <div class="inc rv d1">
+        <svg class="inc-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1"><path d="M16 4h16l-2 14a6 6 0 0 1-12 0z"/><path d="M24 24v18M16 44h16"/><path d="M17 12h14"/></svg>
+        <div class="idx">ii.</div>
+        <h3>The Dinner</h3>
+        <ul>
+          <li>Fresh flower arrangements on the table</li>
+          <li>Long or round table set-up (10 and 20 guest packages)</li>
+        </ul>
+      </div>
+      <div class="inc rv d2">
+        <svg class="inc-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1"><path d="M10 6h22l8 8v28H10z"/><path d="M32 6v8h8M16 22h16M16 29h16M16 36h10"/></svg>
+        <div class="idx">iii.</div>
+        <h3>Your Planning Team</h3>
+        <ul>
+          <li>English-speaking celebrant (non-legal)</li>
+          <li>Full planning and bespoke coordination</li>
+          <li>Dedicated planner and personal assistant</li>
+          <li>Concept development and moodboard</li>
+          <li>Detailed timeline and production management</li>
+          <li>Full vendor curation and coordination</li>
+          <li>On-the-day professional execution team</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="gallery">
+  <div class="wrap">
+    <div class="gal-head">
+      <div class="eyebrow rv">Moments From the Garden</div>
+      <h2 class="rv d1">A Glimpse of <em>Your Day</em></h2>
+    </div>
+    <div class="gal-grid">
+      <figure class="g1 rv"><img data-px src="images/wedding-aisle.jpg" alt="Aisle florals of hydrangea, pine and white tulips beside Tiffany chairs" loading="lazy"></figure>
+      <figure class="g2 rv d1"><img data-px src="images/wedding-arch-detail.jpg" alt="Close-up of the wedding arch with green drapery and white orchids" loading="lazy"></figure>
+      <figure class="g3 rv d2"><img data-px src="images/wedding-table-garland.jpg" alt="Cascading floral garland on a sage velvet dinner table" loading="lazy"></figure>
+    </div>
+  </div>
+</section>
+
+<!-- SPLIT -->
+<section class="split">
+  <div class="ph"><img data-px src="images/wedding-table-setting.jpg" alt="Dinner table setting with rattan chargers, crystal glasses and greenery" loading="lazy"></div>
+  <div class="split-copy">
+    <div class="eyebrow rv">So You Can Simply Be Present</div>
+    <h2 class="rv d1">We Hold the Details. <em>You Hold Each Other.</em></h2>
+    <p class="rv d2">Your dedicated planner walks beside you from the first conversation to the final toast.</p>
+    <ol class="steps rv d3">
+      <li>Share your date and your vision</li>
+      <li>Shape the concept and moodboard together</li>
+      <li>We curate vendors and build your timeline</li>
+      <li>Arrive, breathe, and say “I do”</li>
+    </ol>
+  </div>
+</section>
+
+<!-- ENHANCEMENTS -->
+<section class="enh">
+  <div class="wrap enh-grid">
+    <div class="enh-side">
+      <div class="eyebrow rv">Make It Yours</div>
+      <h2 class="rv d1">Optional Enhancements</h2>
+      <p class="rv d2">Add the touches that make the day unmistakably yours. Your planner will help you choose.</p>
+      <div class="note rv d3">The ceremony is a symbolic (non-legal) celebration.</div>
+    </div>
+    <ul class="enh-list">
+      <li class="rv"><span class="n">One-tier real wedding cake</span><span class="v"><b>IDR</b> 2.000.000</span></li>
+      <li class="rv"><span class="n">Two-tier real wedding cake</span><span class="v"><b>IDR</b> 4.500.000</span></li>
+      <li class="rv"><span class="n">Bridal make-up &amp; hairdo<small>One session</small></span><span class="v"><b>IDR</b> 5.850.000</span></li>
+      <li class="rv"><span class="n">2 photographers &amp; 2 videographers<small>Max. 8 hours</small></span><span class="v"><b>IDR</b> 19.500.000</span></li>
+      <li class="rv"><span class="n">Live music duo for dinner reception<small>Max. 2 hours</small></span><span class="v"><b>IDR</b> 5.850.000</span></li>
+      <li class="rv"><span class="n">Fairy lights</span><span class="v"><b>IDR</b> 7.800.000</span></li>
+      <li class="rv"><span class="n">Sound system &amp; microphone</span><span class="v"><b>IDR</b> 5.000.000</span></li>
+      <li class="rv"><span class="n">Event generator</span><span class="v"><b>IDR</b> 3.250.000</span></li>
+      <li class="rv"><span class="n">English-speaking master of ceremonies</span><span class="v"><b>IDR</b> 11.700.000</span></li>
+    </ul>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta" id="book">
+  <svg class="ring" viewBox="0 0 400 400" aria-hidden="true"><g><circle cx="200" cy="200" r="198"/><circle cx="200" cy="200" r="160" stroke-dasharray="2 6"/><circle cx="200" cy="200" r="120"/></g></svg>
+  <div class="wrap">
+    <div class="eyebrow rv">Begin Your Story</div>
+    <h2 class="rv d1">Let’s Plan Your Day <em>Together</em></h2>
+    <p class="rv d2">Share your date and your vision, and our wedding team will personally guide you through every step.</p>
+    <div class="contact rv d3">
+      <a href="mailto:hello@gdasbali.com?subject=Wedding%20Enquiry">hello@gdasbali.com</a>
+      <!-- TODO: replace 62XXXXXXXXXX with the wedding team's WhatsApp number (country code, no + or spaces) -->
+      <a href="https://wa.me/62XXXXXXXXXX?text=Hello%2C%20I%27d%20like%20to%20enquire%20about%20a%20wedding%20at%20GDAS%20Bali" target="_blank" rel="noopener">WhatsApp us</a>
+    </div>
+    <a href="mailto:hello@gdasbali.com?subject=Wedding%20Enquiry" id="bookBtn" class="btn btn-solid rv d3"><span>Book Your Wedding</span> <span class="arr">→</span></a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="f-grid">
+      <div>
+        <a href="https://gdasbali.com/" class="brand">GDAS BALI<small>HEALTH &amp; WELLNESS RESORT</small></a>
+        <p>Jl. Cempaka, Banjar Kumbuh, Mas,<br>Ubud, Gianyar Regency, Bali 80571</p>
+        <p style="margin-top:12px"><a href="https://maps.google.com/?q=GDAS+Bali+Ubud" target="_blank" rel="noopener">Get Direction →</a></p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="https://gdasbali.com/">Living</a></li>
+          <li><a href="https://gdasbali.com/">Wellbeing</a></li>
+          <li><a href="https://gdasbali.com/">Dining</a></li>
+          <li><a href="https://gdasbali.com/">Experiences</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>&nbsp;</h4>
+        <ul>
+          <li><a href="https://gdasbali.com/">Retreats &amp; Events</a></li>
+          <li><a href="https://gdasbali.com/">Exclusive Offers</a></li>
+          <li><a href="https://gdasbali.com/sustainability">Sustainability</a></li>
+          <li><a href="mailto:hello@gdasbali.com">hello@gdasbali.com</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Newsletter</h4>
+        <p>Stories and offers from Ubud, now and then.</p>
+        <form class="f-news" onsubmit="event.preventDefault();this.querySelector('input').value='';this.querySelector('input').placeholder='Thank you ✦';">
+          <input type="email" placeholder="Your email" aria-label="Email" required>
+          <button aria-label="Subscribe">→</button>
+        </form>
+      </div>
+    </div>
+    <div class="f-bottom">
+      <span>Copyright ©2026 GDAS Bali – Health and Wellness Resort</span>
+      <span class="social"><a href="#">Instagram</a><a href="#">Facebook</a><a href="#">YouTube</a><a href="#">LinkedIn</a><a href="#">Pinterest</a><a href="#">TikTok</a></span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var hdr = document.getElementById('hdr'), media = document.getElementById('heroMedia');
+
+  // Frosted header + hero parallax + photo drift
+  function onScroll(){
+    var y = window.scrollY;
+    hdr.classList.toggle('solid', y > 40);
+    if (reduce) return;
+    if (y < window.innerHeight) media.style.transform = 'translate3d(0,' + (y * .3) + 'px,0)';
+    var vh = window.innerHeight;
+    document.querySelectorAll('[data-px]').forEach(function(img){
+      var r = img.parentElement.getBoundingClientRect();
+      if (r.bottom < 0 || r.top > vh) return;
+      var p = (r.top + r.height/2 - vh/2) / vh;
+      img.style.transform = 'translate3d(0,' + (p * -40).toFixed(1) + 'px,0)';
+    });
+  }
+  window.addEventListener('scroll', onScroll, {passive:true}); onScroll();
+
+  // Reveal on scroll (+ stagger list rows)
+  document.querySelectorAll('.enh-list li').forEach(function(li,i){ li.style.transitionDelay = (i*0.06)+'s'; });
+  var io = new IntersectionObserver(function(es){
+    es.forEach(function(e){
+      if (!e.isIntersecting) return;
+      e.target.classList.add('in');
+      e.target.querySelectorAll('[data-count]').forEach(countUp);
+      io.unobserve(e.target);
+    });
+  }, {threshold:.15, rootMargin:'0px 0px -40px 0px'});
+  document.querySelectorAll('.rv,.mask').forEach(function(el){ io.observe(el); });
+
+  function countUp(el){
+    if (reduce) return;
+    var end = +el.dataset.count, t0 = null;
+    function step(t){ if(!t0) t0=t; var k=Math.min((t-t0)/1400,1); el.textContent=Math.round(end*(1-Math.pow(1-k,3))); if(k<1) requestAnimationFrame(step); }
+    requestAnimationFrame(step);
+  }
+
+  // Package buttons prefill the enquiry email
+  document.querySelectorAll('[data-pkg]').forEach(function(a){
+    a.addEventListener('click', function(){
+      var s = encodeURIComponent('Wedding Enquiry – ' + a.dataset.pkg);
+      var b = document.getElementById('bookBtn');
+      b.href = 'mailto:hello@gdasbali.com?subject=' + s;
+      document.querySelector('.cta .contact a').href = b.href;
+    });
+  });
+
+  // Mobile menu
+  var burger = document.getElementById('burger'), menu = document.getElementById('menu');
+  burger.addEventListener('click', function(){ menu.classList.toggle('open'); });
+  menu.addEventListener('click', function(){ menu.classList.remove('open'); });
+
+  // Drifting petals in the hero
+  if (reduce) return;
+  var c = document.getElementById('petals'), ctx = c.getContext('2d'), W, H, dpr = Math.min(window.devicePixelRatio||1, 2), P = [];
+  function size(){ W = c.offsetWidth; H = c.offsetHeight; c.width = W*dpr; c.height = H*dpr; ctx.setTransform(dpr,0,0,dpr,0,0); }
+  size(); window.addEventListener('resize', size);
+  var n = window.innerWidth < 700 ? 14 : 26;
+  for (var i=0;i<n;i++) P.push(mk(true));
+  function mk(init){ return {x:Math.random()*W, y:init?Math.random()*H:-20, s:4+Math.random()*7, vy:.25+Math.random()*.5, vx:-.2+Math.random()*.5, r:Math.random()*6.28, vr:-.01+Math.random()*.02, w:Math.random()*6.28, a:.25+Math.random()*.45}; }
+  var visible = true;
+  new IntersectionObserver(function(e){ visible = e[0].isIntersecting; }).observe(c);
+  (function loop(){
+    requestAnimationFrame(loop);
+    if (!visible) return;
+    ctx.clearRect(0,0,W,H);
+    P.forEach(function(p,i){
+      p.w += .02; p.y += p.vy; p.x += p.vx + Math.sin(p.w)*.35; p.r += p.vr;
+      if (p.y > H+20) P[i] = mk(false);
+      ctx.save(); ctx.translate(p.x,p.y); ctx.rotate(p.r); ctx.scale(1, .55+Math.abs(Math.sin(p.w))*.45);
+      ctx.globalAlpha = p.a; ctx.fillStyle = '#EDEFE5';
+      ctx.beginPath(); ctx.moveTo(0,-p.s); ctx.quadraticCurveTo(p.s*.9,0,0,p.s); ctx.quadraticCurveTo(-p.s*.9,0,0,-p.s); ctx.fill();
+      ctx.restore();
+    });
+  })();
+})();
+</script>
+</body>
+</html>
