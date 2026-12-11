@@ -61,7 +61,7 @@ h2{font-size:clamp(34px,4.4vw,54px)}
 .scroll-cue{position:absolute;right:5vw;bottom:44px;z-index:3;display:flex;flex-direction:column;align-items:center;gap:12px;font-size:10px;letter-spacing:.3em;text-transform:uppercase;color:rgba(255,255,255,.7);writing-mode:vertical-rl}
 .scroll-cue::after{content:"";width:1px;height:70px;background:linear-gradient(rgba(255,255,255,.8),transparent);animation:cue 2.4s var(--ease) infinite;transform-origin:top}
 @keyframes cue{0%{transform:scaleY(0)}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
-canvas#petals{position:absolute;inset:0;z-index:2;pointer-events:none}
+canvas#petals{position:absolute;inset:0;width:100%;height:100%;z-index:2;pointer-events:none}
 
 /* Photo placeholders — replace with real <img> */
 .ph{background:radial-gradient(120% 90% at 70% 30%,#5A6A49 0%,#475638 60%,#3A472E 100%);display:flex;align-items:center;justify-content:center;color:rgba(255,255,255,.55);font-size:11px;letter-spacing:.3em;text-transform:uppercase;overflow:hidden;position:relative}
